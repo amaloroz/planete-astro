@@ -108,7 +108,7 @@ function lune(L){
  document.querySelector("#moon i").style.clipPath=`inset(0 0 0 ${100-L.illumination}%)`;
 }
 fetch("data/jour.json").then(r=>r.json()).then(lune).catch(()=>lune(DEF));
-function inscrire(e){e.preventDefault();/* branché sur MailerLite à la mise en ligne */e.target.innerHTML="<p>Merci ✦ Ton guide arrive dans ta boîte mail.</p>";return false}
 </script>
+<script src="assets/site.js"></script>
 </body>
 </html>

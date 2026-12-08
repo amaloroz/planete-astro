@@ -100,7 +100,7 @@ def page(titre, desc, corps, prof=""):
 <nav><a href="{prof}index.html#lune">Lune du jour</a><a href="{prof}index.html#signes">Ton signe</a><a href="{prof}ascendant.html">Ton ascendant</a><a href="{prof}index.html#boutique">Boutique</a></nav></header>
 {corps}
 </div><footer><div class="wrap">✦ Planète Astro · <a href="https://www.tiktok.com/@planete.astro" target="_blank" rel="noopener">@planete.astro sur TikTok</a> · <a href="{prof}mentions-legales.html">Mentions légales</a></div></footer>
-<script src="{prof}assets/site.js"></script></body></html>"""
+<script src="https://payhip.com/payhip.js"></script><script src="{prof}assets/site.js"></script></body></html>"""
 
 MAIL = """<section class="cta"><div class="card"><h2>Ton 2027 en 8 dates</h2><p>Reçois ton mini-guide gratuit et l'horoscope de la semaine chaque dimanche.</p><br>
 <form class="mail" onsubmit="return inscrire(event)"><input type="email" required placeholder="Ton adresse e-mail" aria-label="Adresse e-mail"><button class="btn">Je reçois mon guide</button></form>
@@ -122,7 +122,7 @@ for n,g,d,el,pl,portrait,forces,travers,amour,travail,duos in S:
 <small class="n">Ton ascendant compte autant que ton signe : <a href="../ascendant.html">calcule-le gratuitement</a>.</small></div></section>
 <section style="padding-top:0"><div class="card"><span class="tag">Guide 2027</span><h3>Ton année 2027, {n}</h3>
 <p>Amour, travail, argent, mois par mois et 5 dates clés pour le {n} : tout est dans le guide des 12 signes.</p><br>
-<a class="btn" href="https://payhip.com/PlaneteAstro">Voir le guide 2027 – 7,90 €</a></div></section>
+<a class="btn payhip-buy-button" data-theme="none" data-product="Wjch3" href="https://payhip.com/b/Wjch3">Je veux le guide 2027 – 7,90 €</a></div></section>
 {MAIL}"""
     open(f"{R}/signes/{slug(n)}.html","w").write(page(f"{n} ({d}) : caractère, amour, travail – Planète Astro",
         f"Le {n} en mots simples : ses forces, ses petits travers, en amour, au travail et ses meilleurs duos.", corps, "../"))

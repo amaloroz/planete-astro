@@ -74,10 +74,10 @@ footer{border-top:1px solid #d4af3740;padding:26px 0;color:var(--mut);font-size:
  <div class="prods">
   <div class="card prod"><span class="tag">Nouveau</span><h3>Horoscope 2027 – les 12 signes</h3><div class="prix">7,90 €</div>
    <p>Ton année signe par signe : amour, travail, argent, énergie, mois par mois et 5 dates clés. 80 pages, lisibles sur téléphone.</p>
-   <a class="btn" href="https://payhip.com/PlaneteAstro" data-payhip="GUIDE2027">Je le veux</a></div>
+   <a class="btn payhip-buy-button" data-theme="none" data-product="Wjch3" href="https://payhip.com/b/Wjch3">Je le veux</a></div>
   <div class="card prod"><h3>Horoscope Décembre 2026</h3><div class="prix">3,90 €</div>
    <p>Le ciel de décembre semaine par semaine, avec la Pleine Lune de la veille de Noël. 29 pages.</p>
-   <a class="btn" href="https://payhip.com/PlaneteAstro" data-payhip="DEC2026">Je le veux</a></div>
+   <a class="btn payhip-buy-button" data-theme="none" data-product="wf3Kh" href="https://payhip.com/b/wf3Kh">Je le veux</a></div>
   <div class="card prod"><span class="tag">Livre</span><h3>Le Zodiaque des menteurs</h3><div class="prix">sur Amazon</div>
    <p>Le livre, en version papier et numérique.</p>
    <a class="btn line" href="https://amzn.eu/d/0aCrNgpk" rel="noopener" target="_blank">Voir sur Amazon</a></div>
@@ -109,6 +109,7 @@ function lune(L){
 }
 fetch("data/jour.json").then(r=>r.json()).then(lune).catch(()=>lune(DEF));
 </script>
+<script src="https://payhip.com/payhip.js"></script>
 <script src="assets/site.js"></script>
 </body>
 </html>

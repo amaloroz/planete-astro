@@ -1,115 +1,68 @@
 <!DOCTYPE html>
-<html lang="fr">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Planète Astro – Ton ciel, en mots simples</title>
-<meta name="claude:search" content="Page d'accueil d'un site d'astrologie en français, bleu marine et or. On y lit la Lune du jour, on choisit son signe, on laisse son e-mail pour un mini-guide gratuit et on achète des guides PDF. Site vitrine et boutique d'horoscope.">
-<meta name="description" content="Horoscope, Lune du jour et guides d'astrologie en mots simples. Mini-guide 2027 offert.">
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Planète Astro – Horoscope et astrologie en mots simples</title><meta name="description" content="Horoscope de la semaine, Lune du jour, calcul d'ascendant gratuit et guides d'astrologie en PDF. Mini-guide 2027 offert.">
+<meta property="og:title" content="Planète Astro – Horoscope et astrologie en mots simples"><meta property="og:description" content="Horoscope de la semaine, Lune du jour, calcul d'ascendant gratuit et guides d'astrologie en PDF. Mini-guide 2027 offert."><meta property="og:image" content="https://planeteastro.eu/img/hero.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b1633'/%3E%3Ctext x='16' y='23' font-size='20' text-anchor='middle' fill='%23d4af37'%3E%E2%9C%A6%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
-<style>
-:root{--marine:#0b1633;--marine2:#13224a;--or:#d4af37;--or2:#f1d98a;--txt:#f4f1e8;--mut:#b9c0d6}
-*{box-sizing:border-box;margin:0}
-body{font-family:Lora,Georgia,serif;background:var(--marine);color:var(--txt);line-height:1.6;
- background-image:radial-gradient(1px 1px at 20% 30%,#fff8 50%,transparent),radial-gradient(1px 1px at 70% 10%,#fff6 50%,transparent),radial-gradient(1.5px 1.5px at 85% 60%,#fff7 50%,transparent),radial-gradient(1px 1px at 40% 80%,#fff5 50%,transparent);background-attachment:fixed}
-a{color:var(--or2)}
-.wrap{max-width:960px;margin:auto;padding:0 18px}
-header{display:flex;justify-content:space-between;align-items:center;padding:16px 0;border-bottom:1px solid #d4af3740}
-.logo{font-weight:700;font-size:1.25rem;color:var(--or);text-decoration:none;letter-spacing:.5px}
-nav a{margin-left:14px;text-decoration:none;font-size:.95rem;color:var(--txt)}
-@media(max-width:640px){nav{display:none}}
-h1,h2,h3{color:var(--or);line-height:1.25}
-h1{font-size:clamp(1.9rem,6vw,2.8rem)}h2{font-size:1.6rem;margin-bottom:12px}
-section{padding:44px 0}
-.card{background:var(--marine2);border:1px solid var(--or);border-radius:14px;padding:22px}
-.hero{text-align:center;padding:54px 0 30px}.hero p{color:var(--mut);font-size:1.1rem;margin:12px auto 22px;max-width:560px}
-form.mail{display:flex;gap:8px;max-width:460px;margin:auto;flex-wrap:wrap}
-form.mail input{flex:1 1 220px;padding:13px;border-radius:10px;border:1px solid var(--or);background:#0008;color:var(--txt);font:inherit}
-.btn{display:inline-block;background:var(--or);color:var(--marine);font-weight:700;border:0;border-radius:10px;padding:13px 20px;font:inherit;font-weight:700;cursor:pointer;text-decoration:none}
-.btn.line{background:none;color:var(--or);border:1px solid var(--or)}
-small.n{display:block;color:var(--mut);font-size:.8rem;margin-top:8px}
-.lune{display:grid;grid-template-columns:110px 1fr;gap:20px;align-items:center}
-.moon{width:110px;height:110px;border-radius:50%;background:#2a3560;position:relative;overflow:hidden;box-shadow:0 0 30px #f1d98a55}
-.moon i{position:absolute;inset:0;border-radius:50%;background:var(--or2)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px}
-.signe{text-align:center;padding:14px 8px;border:1px solid #d4af3760;border-radius:12px;text-decoration:none;color:var(--txt);background:#ffffff08}
-.signe b{display:block;font-size:1.6rem;color:var(--or)}.signe span{font-size:.8rem;color:var(--mut)}
-.prods{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
-.prod h3{font-size:1.15rem}.prix{font-size:1.4rem;color:var(--or2);font-weight:700;margin:6px 0 12px}
-.prod p{color:var(--mut);font-size:.95rem;margin-bottom:14px}
-.tag{display:inline-block;font-size:.75rem;border:1px solid var(--or);border-radius:20px;padding:2px 10px;color:var(--or);margin-bottom:8px}
-footer{border-top:1px solid #d4af3740;padding:26px 0;color:var(--mut);font-size:.85rem;text-align:center}
-</style>
-</head>
-<body>
-<div class="wrap">
-<header><a class="logo" href="/">✦ Planète Astro</a>
-<nav><a href="#lune">Lune du jour</a><a href="#signes">Ton signe</a><a href="ascendant.html">Ton ascendant</a><a href="#boutique">Boutique</a><a href="#portrait">Portrait écrit</a></nav></header>
-
-<section class="hero">
- <h1>Ton ciel, en mots simples</h1>
- <p>Chaque semaine, ce que les astres disent de ta vie de tous les jours. Reçois tout de suite ton mini-guide <b>« Ton 2027 en 8 dates »</b>, offert.</p>
- <form class="mail" id="f-mail" onsubmit="return inscrire(event)">
-  <input type="email" required placeholder="Ton adresse e-mail" aria-label="Adresse e-mail">
-  <button class="btn">Je reçois mon guide</button>
- </form>
- <small class="n">1 lettre par semaine, désinscription en un clic. Zéro spam.</small>
-</section>
-
-<section id="lune"><div class="card lune">
- <div class="moon" id="moon"><i></i></div>
- <div><span class="tag" id="l-date">Lune du jour</span>
-  <h2 id="l-titre">Lune du jour</h2>
-  <p id="l-txt"></p>
-  <small class="n" id="l-next"></small></div>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css"></head><body>
+<header><div class="wrap"><a class="logo" href="index.html">✦ Planète Astro</a>
+<nav><a href="index.html#boutique">Boutique</a><a href="portrait.html">Portrait écrit</a><a href="index.html#signes">Les signes</a><a href="ascendant.html">Ton ascendant</a><a class="btn sm" href="index.html#boutique">Guide 2027</a></nav></div></header>
+<main>
+<section class="hero"><div class="wrap">
+<span class="eyebrow">ASTROLOGIE · EN MOTS SIMPLES</span>
+<h1>Ton ciel, enfin expliqué simplement</h1>
+<p class="lead">Chaque semaine, ce que les astres disent de ta vie de tous les jours : amour, travail, énergie. Reçois tout de suite ton mini-guide <b>« Ton 2027 en 8 dates »</b>, offert.</p>
+<div class="center"><form class="mail" onsubmit="return inscrire(event)"><input type="email" required placeholder="Ton adresse e-mail" aria-label="Adresse e-mail"><button class="btn">Je reçois mon guide</button></form></div>
+<div class="preuves"><span>Gratuit</span><span>1 lettre le dimanche</span><span>Désinscription en un clic</span></div>
 </div></section>
-
-<section id="signes"><h2>Ton signe</h2>
- <div class="grid" id="grid"></div>
- <p style="margin-top:16px;text-align:center"><a class="btn line" href="ascendant.html">✦ Calcule ton ascendant gratuitement</a></p>
-</section>
-
-<section id="boutique"><h2>La boutique</h2>
- <div class="prods">
-  <div class="card prod"><span class="tag">Nouveau</span><h3>Horoscope 2027 – les 12 signes</h3><div class="prix">7,90 €</div>
-   <p>Ton année signe par signe : amour, travail, argent, énergie, mois par mois et 5 dates clés. 80 pages, lisibles sur téléphone.</p>
-   <a class="btn payhip-buy-button" data-theme="none" data-product="Wjch3" href="https://payhip.com/b/Wjch3">Je le veux</a></div>
-  <div class="card prod"><h3>Horoscope Décembre 2026</h3><div class="prix">3,90 €</div>
-   <p>Le ciel de décembre semaine par semaine, avec la Pleine Lune de la veille de Noël. 29 pages.</p>
-   <a class="btn payhip-buy-button" data-theme="none" data-product="wf3Kh" href="https://payhip.com/b/wf3Kh">Je le veux</a></div>
-  <div class="card prod"><span class="tag">Livre</span><h3>Le Zodiaque des menteurs</h3><div class="prix">sur Amazon</div>
-   <p>Le livre, en version papier et numérique.</p>
-   <a class="btn line" href="https://amzn.eu/d/0aCrNgpk" rel="noopener" target="_blank">Voir sur Amazon</a></div>
- </div>
-</section>
-
-<section id="portrait"><div class="card">
- <span class="tag">Bientôt</span>
- <h2>Ton portrait astral, écrit pour toi</h2>
- <p>Un texte original, rédigé à partir de ta date, ton heure et ton lieu de naissance : ton ascendant, ta Lune et ce qu'ils disent de toi, en mots simples. Livré en PDF.</p>
- <p style="margin:14px 0"><a class="btn" href="#top" onclick="document.querySelector('#f-mail input').focus();return false">Être prévenu·e de l'ouverture</a></p>
- <small class="n">L'astrologie est un outil de réflexion, pas une prédiction. Elle ne remplace pas un avis médical, juridique ou financier.</small>
+<section class="band alt" style="padding-block:34px"><div class="wrap confiance">
+<div><svg viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><p><b>Paiement sécurisé</b><span>Carte bancaire ou PayPal via Payhip.</span></p></div>
+<div><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 20h16"/></svg><p><b>Téléchargement immédiat</b><span>Ton PDF arrive par e-mail, lisible sur téléphone.</span></p></div>
+<div><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18M6 6l12 12M18 6 6 18"/></svg><p><b>Dates calculées</b><span>Positions réelles des planètes (Swiss Ephemeris, NASA).</span></p></div>
+<div><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><p><b>Une vraie personne</b><span>Une question ? contact@planeteastro.eu</span></p></div>
 </div></section>
-</div>
-
-<footer><div class="wrap">✦ Planète Astro · <a href="https://www.tiktok.com/@planete.astro" target="_blank" rel="noopener">@planete.astro sur TikTok</a> · <a href="mentions-legales.html">Mentions légales</a><br>Positions des planètes calculées avec la Swiss Ephemeris.</div></footer>
-
+<section class="band" id="boutique"><div class="wrap">
+<div class="center"><span class="eyebrow">LA BOUTIQUE</span><h2>Les guides Planète Astro</h2><p class="lead">Des PDF clairs, faits pour être lus sur téléphone, avec de vraies dates calculées.</p></div>
+<div class="card vedette" style="margin-bottom:22px">
+<div class="couv"><img src="img/signes/capricorne.webp" alt=""><b>2027</b><i>HOROSCOPE · 12 SIGNES</i><i style="font-size:.7rem;margin-top:14px">PLANÈTE ASTRO</i></div>
+<div><span class="tag">NOUVEAU · ANNÉE 2027</span><h2 style="margin-bottom:6px">Horoscope 2027 – le guide complet des 12 signes</h2>
+<div class="prix">7,90 €</div>
+<ul class="l"><li>Ton année signe par signe : amour, travail, argent, énergie</li><li>Le mois par mois et tes 5 dates clés</li><li>Le calendrier 2027 : Lunes, éclipses, rétrogrades</li><li>80 pages, lisibles sur téléphone, en mots simples</li></ul>
+<a class="btn payhip-buy-button" data-theme="none" data-product="Wjch3" href="https://payhip.com/b/Wjch3">Je veux mon guide 2027</a>
+<p class="paiement">Paiement sécurisé · Téléchargement immédiat · PDF à usage personnel</p></div></div>
+<div class="grid3">
+<div class="card prod"><div class="vis"><img src="img/signes/sagittaire.webp" alt="" loading="lazy"></div><span class="tag">DÉCEMBRE</span><h3>Horoscope Décembre 2026</h3><div class="prix">3,90 €</div><p>Ton mois semaine par semaine, avec la Pleine Lune de la veille de Noël. 29 pages.</p><br><a class="btn payhip-buy-button" data-theme="none" data-product="wf3Kh" href="https://payhip.com/b/wf3Kh">Je le veux</a></div>
+<div class="card prod" style="border-color:var(--or)"><div class="vis"><img src="img/signes/vierge.webp" alt="" loading="lazy"></div><span class="tag">SUR MESURE</span><h3>Ton portrait astral, écrit pour toi</h3><div class="prix">29 €</div><p>Un texte unique, rédigé à partir de ta date, ton heure et ton lieu de naissance : ton Soleil, ta Lune, ton ascendant et ce qu'ils disent de toi.</p><br><a class="btn" href="portrait.html">Découvrir</a></div>
+<div class="card prod"><div class="vis contain"><img src="img/livre-zodiaque-menteurs.webp" alt="Couverture du livre Le Zodiaque des menteurs" loading="lazy"></div><span class="tag">LIVRE · ROMAN</span><h3>Le Zodiaque des menteurs</h3><div class="prix" style="font-size:1.1rem">Tome 1 · Amelle Rozki</div><p>Et si ton voisin était un menteur… ? Un roman à suspense où l'astrologie mène l'enquête.</p><br><a class="btn line" href="https://amzn.eu/d/0aCrNgpk" rel="noopener">Voir sur Amazon</a></div>
+</div></div></section>
+<section class="band alt" id="lune"><div class="wrap"><div class="lune">
+<div class="moon" id="moon"><i></i></div>
+<div><span class="eyebrow" id="l-date">LUNE DU JOUR</span><h2 id="l-titre">Lune du jour</h2><p id="l-txt"></p><small class="n" id="l-next"></small></div>
+</div></div></section>
+<section class="band" id="signes"><div class="wrap">
+<div class="center"><span class="eyebrow">LES 12 SIGNES</span><h2>Trouve ton signe</h2><p class="lead">Ce qui te rend unique, en amour comme au travail.</p></div>
+<div class="signes"><a class="signe" href="signes/belier.html"><img src="img/signes/belier.webp" alt="Bélier" loading="lazy" width="272" height="409"><span>21 mars – 19 avril</span></a><a class="signe" href="signes/taureau.html"><img src="img/signes/taureau.webp" alt="Taureau" loading="lazy" width="272" height="409"><span>20 avril – 20 mai</span></a><a class="signe" href="signes/gemeaux.html"><img src="img/signes/gemeaux.webp" alt="Gémeaux" loading="lazy" width="272" height="409"><span>21 mai – 20 juin</span></a><a class="signe" href="signes/cancer.html"><img src="img/signes/cancer.webp" alt="Cancer" loading="lazy" width="272" height="409"><span>21 juin – 22 juillet</span></a><a class="signe" href="signes/lion.html"><img src="img/signes/lion.webp" alt="Lion" loading="lazy" width="272" height="409"><span>23 juillet – 22 août</span></a><a class="signe" href="signes/vierge.html"><img src="img/signes/vierge.webp" alt="Vierge" loading="lazy" width="272" height="409"><span>23 août – 22 sept.</span></a><a class="signe" href="signes/balance.html"><img src="img/signes/balance.webp" alt="Balance" loading="lazy" width="272" height="409"><span>23 sept. – 22 oct.</span></a><a class="signe" href="signes/scorpion.html"><img src="img/signes/scorpion.webp" alt="Scorpion" loading="lazy" width="272" height="409"><span>23 oct. – 21 nov.</span></a><a class="signe" href="signes/sagittaire.html"><img src="img/signes/sagittaire.webp" alt="Sagittaire" loading="lazy" width="272" height="409"><span>22 nov. – 21 déc.</span></a><a class="signe" href="signes/capricorne.html"><img src="img/signes/capricorne.webp" alt="Capricorne" loading="lazy" width="272" height="409"><span>22 déc. – 19 janv.</span></a><a class="signe" href="signes/verseau.html"><img src="img/signes/verseau.webp" alt="Verseau" loading="lazy" width="272" height="409"><span>20 janv. – 18 févr.</span></a><a class="signe" href="signes/poissons.html"><img src="img/signes/poissons.webp" alt="Poissons" loading="lazy" width="272" height="409"><span>19 févr. – 20 mars</span></a></div></div></section>
+<section class="band alt"><div class="wrap appel">
+<div><span class="eyebrow">OUTIL GRATUIT</span><h2 style="margin:0">Connais-tu ton ascendant ?</h2><p class="lead">Il dit comment les autres te voient. Calcul précis en 10 secondes.</p></div>
+<a class="btn" href="ascendant.html">Calculer mon ascendant</a></div></section>
+<section class="band center" id="lettre"><div class="wrap">
+<span class="eyebrow">LA LETTRE DU DIMANCHE</span><h2>Ta semaine, chaque dimanche</h2>
+<p class="lead">L'horoscope de la semaine pour ton signe, en mots simples. Et tout de suite, ton mini-guide « Ton 2027 en 8 dates ».</p>
+<form class="mail" onsubmit="return inscrire(event)"><input type="email" required placeholder="Ton adresse e-mail" aria-label="Adresse e-mail"><button class="btn">Je m'inscris</button></form><small class="n">Gratuit · Zéro spam · Désinscription en un clic</small></div></section>
 <script>
-const SIGNES=[["♈","Bélier","21 mars – 19 avril"],["♉","Taureau","20 avril – 20 mai"],["♊","Gémeaux","21 mai – 20 juin"],["♋","Cancer","21 juin – 22 juillet"],["♌","Lion","23 juillet – 22 août"],["♍","Vierge","23 août – 22 sept."],["♎","Balance","23 sept. – 22 oct."],["♏","Scorpion","23 oct. – 21 nov."],["♐","Sagittaire","22 nov. – 21 déc."],["♑","Capricorne","22 déc. – 19 janv."],["♒","Verseau","20 janv. – 18 févr."],["♓","Poissons","19 févr. – 20 mars"]];
-const slug=s=>s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
-document.getElementById("grid").innerHTML=SIGNES.map(([g,n,d])=>`<a class="signe" href="signes/${slug(n)}.html"><b>${g}&#xFE0E;</b>${n}<br><span>${d}</span></a>`).join("");
-const DEF={"date":"2026-12-09","phase":"Nouvelle Lune","illumination":0,"signe":"Sagittaire","ambiance":"besoin d'air et d'horizon : bouge !","prochaine_nouvelle":"7 janvier à 21h24","prochaine_pleine":"24 décembre à 2h28"};
-function lune(L){
- const d=new Date(L.date+"T12:00");document.getElementById("l-date").textContent=d.toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long"});
- document.getElementById("l-titre").textContent=`${L.phase} en ${L.signe}`;
- document.getElementById("l-txt").textContent=`Aujourd'hui, la Lune est en ${L.signe} : ${L.ambiance}`;
- document.getElementById("l-next").textContent=`Prochaine Pleine Lune : ${L.prochaine_pleine} · Prochaine Nouvelle Lune : ${L.prochaine_nouvelle}`;
- document.querySelector("#moon i").style.clipPath=`inset(0 0 0 ${100-L.illumination}%)`;
-}
-fetch("data/jour.json").then(r=>r.json()).then(lune).catch(()=>lune(DEF));
-</script>
-<script src="https://payhip.com/payhip.js"></script>
-<script src="assets/site.js"></script>
-</body>
-</html>
+{const DEF={"date":"2026-12-09","phase":"Nouvelle Lune","illumination":0,"signe":"Sagittaire","ambiance":"besoin d'air et d'horizon : bouge !","prochaine_nouvelle":"7 janvier à 21h24","prochaine_pleine":"24 décembre à 2h28"};
+function lune(L){const d=new Date(L.date+"T12:00");document.getElementById("l-date").textContent="LUNE DU "+d.toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long"}).toUpperCase();
+document.getElementById("l-titre").textContent=L.phase+" en "+L.signe;
+document.getElementById("l-txt").textContent="Aujourd'hui, la Lune est en "+L.signe+" : "+L.ambiance;
+document.getElementById("l-next").textContent="Prochaine Pleine Lune : "+L.prochaine_pleine+" · Prochaine Nouvelle Lune : "+L.prochaine_nouvelle;
+document.querySelector("#moon i").style.clipPath="inset(0 0 0 "+(100-L.illumination)+"%)";}
+fetch("data/jour.json").then(r=>r.json()).then(lune).catch(()=>lune(DEF));}
+</script></main>
+<footer><div class="wrap"><div class="pied">
+<div><b>✦ Planète Astro</b>L'astrologie en mots simples, pour mieux se comprendre au quotidien. Positions des planètes calculées avec la Swiss Ephemeris.</div>
+<div><b>Boutique</b><a href="https://payhip.com/b/Wjch3">Guide Horoscope 2027</a><a href="https://payhip.com/b/wf3Kh">Horoscope Décembre 2026</a><a href="portrait.html">Portrait astral écrit</a><a href="https://amzn.eu/d/0aCrNgpk" rel="noopener">Le Zodiaque des menteurs</a></div>
+<div><b>Gratuit</b><a href="ascendant.html">Calcul d'ascendant</a><a href="index.html#lune">Lune du jour</a><a href="index.html#lettre">Lettre du dimanche</a><a href="https://www.tiktok.com/@planete.astro" rel="noopener">TikTok @planete.astro</a></div>
+<div><b>Contact</b>contact@planeteastro.eu<a href="mentions-legales.html">Mentions légales</a><span style="display:block;margin-top:8px">Paiements sécurisés par Payhip (carte, PayPal).</span></div>
+</div><div class="copy">© 2026 Planète Astro · L'astrologie est un outil de réflexion, pas une prédiction garantie.</div></div></footer>
+<script src="https://payhip.com/payhip.js"></script><script src="assets/site.js"></script></body></html>

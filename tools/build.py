@@ -20,7 +20,7 @@ def buy(url, txt, cls="btn"):
 def page(titre, desc, corps, p=""):
     return f"""<!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{titre}</title><meta name="description" content="{desc}">
+<title>{titre}</title><meta name="description" content="{desc}"><meta name="robots" content="index,follow">
 <meta property="og:title" content="{titre}"><meta property="og:description" content="{desc}"><meta property="og:image" content="https://planeteastro.eu/img/hero.webp">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b1633'/%3E%3Ctext x='16' y='23' font-size='20' text-anchor='middle' fill='%23d4af37'%3E%E2%9C%A6%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -168,3 +168,10 @@ ML = """<section class="band"><div class="wrap" style="max-width:820px"><div cla
 <h3>Avertissement</h3><p>L'astrologie est un outil de réflexion, pas une prédiction garantie. Elle ne remplace pas un avis médical, juridique ou financier.</p></div></div></section>"""
 open(f"{R}/mentions-legales.html","w").write(page("Mentions légales – Planète Astro","Mentions légales du site Planète Astro.",ML))
 print("ok")
+
+# ---------- SEO ----------
+import datetime
+urls=["","ascendant.html","portrait.html","mentions-legales.html"]+[f"signes/{slug(n)}.html" for n,*_ in S]
+today=datetime.date.today().isoformat()
+open(f"{R}/sitemap.xml","w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+"".join(f"<url><loc>https://planeteastro.eu/{u}</loc><lastmod>{today}</lastmod></url>\n" for u in urls)+"</urlset>\n")
+open(f"{R}/robots.txt","w").write("User-agent: *\nAllow: /\nSitemap: https://planeteastro.eu/sitemap.xml\n")

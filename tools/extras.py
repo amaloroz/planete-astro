@@ -9,8 +9,7 @@ def W(rel, titre, desc, corps, p="../"):
     os.makedirs(os.path.dirname(f"{R}/{rel}") or R, exist_ok=True)
     open(f"{R}/{rel}", "w").write(page(titre, desc, corps, p)); EXTRA_URLS.append(rel)
 coeurs = lambda n: '<span class="coeurs">' + "♥" * n + '<i>' + "♥" * (5 - n) + "</i></span>"
-SEL = lambda p: ("<form class=\"choix\" onsubmit=\"var a=this.a.value,b=this.b.value,o=" + json.dumps([slug(n) for n in NOMS]) +
-    ";if(a==b){location.href='" + p + "compatibilite/'+a+'-'+b+'.html'}else{var x=o.indexOf(a)<o.indexOf(b)?[a,b]:[b,a];location.href='" + p + "compatibilite/'+x[0]+'-'+x[1]+'.html'}return false\">"
+SEL = lambda p: (f'<form class="choix" data-p="{p}" onsubmit="return compat(this)">'
     + "".join(f'<select name="{k}" aria-label="Signe {i}">' + "".join(f'<option value="{slug(n)}"{" selected" if n==d else ""}>{n}</option>' for n in NOMS) + "</select>" + ("<span>&amp;</span>" if k=="a" else "")
               for i,(k,d) in enumerate([("a","Bélier"),("b","Lion")],1)) + '<button class="btn">Voir notre compatibilité</button></form>')
 

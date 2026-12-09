@@ -8,7 +8,7 @@ slug = lambda s: unicodedata.normalize("NFD", s).encode("ascii", "ignore").decod
 
 GUIDE = "https://payhip.com/b/Wjch3"; DEC = "https://payhip.com/b/wf3Kh"; JAN = "https://payhip.com/b/6XRQC"; PACK = "https://payhip.com/order?link=k74LT"
 AMAZON = "https://amzn.eu/d/0aCrNgpk"
-PORTRAIT = "mailto:contact@planeteastro.eu?subject=Commande%20portrait%20astral%20%C3%A9crit"  # remplacé par le lien Payhip dès que le produit existe
+PORTRAIT = "https://payhip.com/b/l8VPd"; ASCG = "https://payhip.com/b/KuF6R"
 PORTRAIT_PRIX = "29 €"
 
 def buy(url, txt, cls="btn"):
@@ -31,7 +31,7 @@ def page(titre, desc, corps, p=""):
 <main>{corps}</main>
 <footer><div class="wrap"><div class="pied">
 <div><b>✦ Planète Astro</b>L'astrologie en mots simples, pour mieux se comprendre au quotidien. Positions des planètes calculées avec la Swiss Ephemeris.</div>
-<div><b>Boutique</b><a href="{GUIDE}">Guide Horoscope 2027</a><a href="{JAN}">Horoscope Janvier 2027</a><a href="{PACK}">Pack 2027</a><a href="{DEC}">Horoscope Décembre 2026</a><a href="{p}portrait.html">Portrait astral écrit</a><a href="{AMAZON}" rel="noopener">Le Zodiaque des menteurs</a></div>
+<div><b>Boutique</b><a href="{GUIDE}">Guide Horoscope 2027</a><a href="{JAN}">Horoscope Janvier 2027</a><a href="{PACK}">Pack 2027</a><a href="{DEC}">Horoscope Décembre 2026</a><a href="{p}portrait.html">Portrait astral écrit</a><a href="{ASCG}">Guide des 12 ascendants</a><a href="{AMAZON}" rel="noopener">Le Zodiaque des menteurs</a></div>
 <div><b>Gratuit</b><a href="{p}ascendant.html">Calcul d'ascendant</a><a href="{p}index.html#lune">Lune du jour</a><a href="{p}index.html#lettre">Lettre du dimanche</a><a href="https://www.tiktok.com/@planete.astro" rel="noopener">TikTok @planete.astro</a></div>
 <div><b>Contact</b>contact@planeteastro.eu<a href="{p}mentions-legales.html">Mentions légales</a><span style="display:block;margin-top:8px">Paiements sécurisés par Payhip (carte, PayPal).</span></div>
 </div><div class="copy">© 2026 Planète Astro · L'astrologie est un outil de réflexion, pas une prédiction garantie.</div></div></footer>
@@ -74,7 +74,8 @@ INDEX = f"""
 <div class="grid3">
 <div class="card prod"><div class="vis"><img src="img/signes/capricorne.webp" alt="" loading="lazy" style="object-position:center 30%"></div><span class="tag">NOUVEAU · JANVIER</span><h3>Horoscope Janvier 2027</h3><div class="prix">3,90 €</div><p>Ton mois semaine par semaine : Nouvelle Lune du 7, Mars qui ralentit, Pleine Lune du 22. 28 pages.</p><br>{buy(JAN,"Je le veux")}</div>
 <div class="card prod"><div class="vis"><img src="img/signes/sagittaire.webp" alt="" loading="lazy"></div><span class="tag">DÉCEMBRE</span><h3>Horoscope Décembre 2026</h3><div class="prix">3,90 €</div><p>Ton mois semaine par semaine, avec la Pleine Lune de la veille de Noël. 29 pages.</p><br>{buy(DEC,"Je le veux")}</div>
-<div class="card prod" style="border-color:var(--or)"><div class="vis"><img src="img/signes/vierge.webp" alt="" loading="lazy"></div><span class="tag">SUR MESURE</span><h3>Ton portrait astral, écrit pour toi</h3><div class="prix">{PORTRAIT_PRIX}</div><p>Un texte unique, rédigé à partir de ta date, ton heure et ton lieu de naissance : ton Soleil, ta Lune, ton ascendant et ce qu'ils disent de toi.</p><br><a class="btn" href="portrait.html">Découvrir</a></div>
+<div class="card prod"><div class="vis"><img src="img/signes/balance.webp" alt="" loading="lazy"></div><span class="tag">NOUVEAU · ASCENDANT</span><h3>Ton ascendant – les 12 expliqués</h3><div class="prix">4,90 €</div><p>Ce que ton ascendant dit de toi (et de tes proches), avec tes dates clés 2027. 51 pages.</p><br>{buy(ASCG,"Je le veux")}</div>
+<div class="card prod" style="border-color:var(--or)"><div class="vis"><img src="img/signes/vierge.webp" alt="" loading="lazy"></div><span class="tag">SUR MESURE</span><h3>Ton portrait astral, écrit pour toi</h3><div class="prix">{PORTRAIT_PRIX}</div><p>Un texte unique avec ton prénom : ton Soleil, ta Lune, ton ascendant, et tes dates clés sur 12 mois avec un conseil pour chacune.</p><br><a class="btn" href="portrait.html">Découvrir</a></div>
 <div class="card prod"><div class="vis contain"><img src="img/livre-zodiaque-menteurs.webp" alt="Couverture du livre Le Zodiaque des menteurs" loading="lazy"></div><span class="tag">LIVRE · ROMAN</span><h3>Le Zodiaque des menteurs</h3><div class="prix" style="font-size:1.1rem">Tome 1 · Amelle Rozki</div><p>Et si ton voisin était un menteur… ? Un roman à suspense où l'astrologie mène l'enquête.</p><br><a class="btn line" href="{AMAZON}" rel="noopener">Voir sur Amazon</a></div>
 </div></div></section>
 <section class="band alt" id="lune"><div class="wrap"><div class="lune">
@@ -124,22 +125,27 @@ for n,g,d,el,pl,portrait,forces,travers,amour,travail,duos in S:
 # ---------- Ascendant ----------
 open(f"{R}/ascendant.html","w").write(page("Calcule ton ascendant gratuitement – Planète Astro","Calcule ton ascendant en 10 secondes avec ta date, ton heure et ta ville de naissance. Gratuit.",
   '<div class="wrap">'+ASC.replace('<section class="hero" style="padding-bottom:10px">','<section class="band center" style="padding-bottom:10px">').replace('<section class="cta" id="suite" hidden><div class="card">','<section class="cta" id="suite" hidden><div class="card center" style="margin-top:20px">')
-  .replace('</script>','</script>')+f'<section class="band"><div class="card appel"><div><span class="tag">SUR MESURE</span><h3>Ton ascendant, ta Lune, ton Soleil… réunis dans un texte écrit pour toi</h3></div><a class="btn" href="portrait.html">Mon portrait astral – {PORTRAIT_PRIX}</a></div></section></div>'))
+  .replace('</script>','</script>')+f'<section class="band" style="padding-bottom:0"><div class="card appel"><div><span class="tag">GUIDE · 4,90 €</span><h3>Tout sur ton ascendant (et celui de tes proches) + tes dates 2027</h3></div>{buy(ASCG,"Je découvre le guide")}</div></section><section class="band"><div class="card appel"><div><span class="tag">SUR MESURE</span><h3>Ton ascendant, ta Lune, ton Soleil… réunis dans un texte écrit pour toi</h3></div><a class="btn" href="portrait.html">Mon portrait astral – {PORTRAIT_PRIX}</a></div></section></div>'))
 
 # ---------- Portrait écrit ----------
 PT = f"""<section class="band"><div class="wrap vedette">
 <img src="img/signes/vierge.webp" alt="" style="max-width:300px;margin:auto;border-radius:16px;border:1px solid var(--or)">
 <div><span class="eyebrow">SUR MESURE · TEXTE ORIGINAL</span><h1>Ton portrait astral, écrit pour toi</h1>
-<p class="lead" style="margin:14px 0">Un texte unique, écrit à partir de ta date, ton heure et ton lieu de naissance. Pas un résumé automatique : ton ciel de naissance raconté en mots simples, comme une lettre qui te ressemble.</p>
+<p class="lead" style="margin:14px 0">Un texte écrit pour toi seul·e, <b>avec ton prénom</b>, à partir de ta date, ton heure et ton lieu de naissance. Et surtout : <b>tes dates clés sur les 12 mois qui suivent ta commande</b>, chacune avec un conseil pour en profiter.</p>
 <div class="prix">{PORTRAIT_PRIX}</div><a class="btn" href="{PORTRAIT}">Commander mon portrait</a>
-<p class="paiement">Livré en PDF sous 7 jours · Paiement sécurisé</p></div></div></section>
+<p class="paiement">PDF d'environ 15 pages · Livré sous 7 jours · Paiement sécurisé · Idéal en cadeau</p></div></div></section>
 <section class="band alt"><div class="wrap"><h2 class="center">Ce que tu reçois</h2><br><div class="duo">
-<div class="card"><h3>Qui tu es</h3><ul class="l"><li>Ton Soleil : ce qui te fait avancer</li><li>Ta Lune : ce dont ton cœur a besoin</li><li>Ton ascendant : l'image que tu donnes</li></ul></div>
-<div class="card"><h3>Ta vie au quotidien</h3><ul class="l"><li>En amour : ce que tu cherches vraiment</li><li>Au travail : tes vrais talents</li><li>Ton conseil personnel et ta phrase-clé</li></ul></div>
-</div><p class="center" style="margin-top:18px;color:var(--mut)">Environ 10 pages en PDF, à garder ou à offrir. Positions calculées avec la Swiss Ephemeris.</p></div></section>
+<div class="card"><h3>Qui tu es</h3><ul class="l"><li>Ton Soleil : ce qui te fait avancer</li><li>Ta Lune : ce dont ton cœur a besoin</li><li>Ton ascendant : l'image que tu donnes</li><li>En amour : ce que tu cherches vraiment</li><li>Au travail et avec l'argent : tes vrais talents</li></ul></div>
+<div class="card"><h3>Tes 12 prochains mois</h3><ul class="l"><li>Tes périodes de chance et d'élan</li><li>Les moments propices à une rencontre</li><li>Les périodes de fatigue à ménager</li><li>Tes nouveaux départs et tes moments de bilan</li><li>Pour chaque date : un conseil et un mot d'encouragement</li></ul></div>
+</div>
+<div class="card" style="margin-top:20px;max-width:760px;margin-inline:auto"><span class="tag">EXEMPLE D'EXTRAIT</span>
+<p><b class="or2">Du 3 au 27 mai — une rencontre possible.</b> Sophie, Vénus traverse ton ciel des amours : tu rayonnes sans faire d'effort. Accepte les invitations, même celles qui ne te tentent pas : c'est souvent là que la vie te surprend. <i>Tu mérites qu'on te regarde comme tu regardes les autres.</i></p>
+<p><b class="or2">Autour du 14 septembre — fatigue à ménager.</b> Ton énergie baisse : ce n'est pas de la faiblesse, c'est ton corps qui te demande une pause. Dis non une fois de plus cette semaine-là. <i>Te reposer, c'est aussi avancer.</i></p>
+<small class="n">Extrait fictif pour montrer le style : ton portrait est calculé et écrit à partir de tes propres dates.</small></div>
+<p class="center" style="margin-top:18px;color:var(--mut)">Environ 15 pages en PDF, à garder ou à offrir. Positions calculées avec la Swiss Ephemeris.</p></div></section>
 <section class="band"><div class="wrap"><h2 class="center">Comment ça marche</h2><br><div class="etapes">
 <div><h3>Tu commandes</h3><p>Paiement sécurisé en ligne.</p></div>
-<div><h3>Tu envoies tes infos</h3><p>Date, heure et ville de naissance, par simple e-mail à contact@planeteastro.eu.</p></div>
+<div><h3>Tu envoies tes infos</h3><p>Ton prénom, ta date, ton heure et ta ville de naissance, par simple e-mail à contact@planeteastro.eu (la fiche reçue après paiement t'explique tout).</p></div>
 <div><h3>Tu reçois ton portrait</h3><p>Ton texte en PDF, dans ta boîte mail, sous 7 jours.</p></div>
 </div></div></section>
 <section class="band alt"><div class="wrap" style="max-width:760px"><h2 class="center">Questions fréquentes</h2>

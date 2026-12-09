@@ -57,6 +57,7 @@ INDEX = f"""
 <section class="hero"><div class="wrap">
 <span class="eyebrow">ASTROLOGIE · EN MOTS SIMPLES</span>
 <h1>Ton ciel, enfin expliqué simplement</h1>
+<nav class="raccourcis"><a href="ascendant.html">✦ Mon ascendant</a><a href="#signes">♈ Mon signe</a><a href="#lune">☾ Lune du jour</a><a href="#boutique">★ Boutique</a><a href="portrait.html">✍ Portrait</a></nav>
 <p class="lead">Chaque semaine, ce que les astres disent de ta vie de tous les jours : amour, travail, énergie. Reçois tout de suite ton mini-guide <b>« Ton 2027 en 8 dates »</b>, offert.</p>
 <div class="center">{mailform()}</div>
 <div class="preuves"><span>Gratuit</span><span>1 lettre le dimanche</span><span>Désinscription en un clic</span></div>
@@ -75,7 +76,7 @@ INDEX = f"""
 <div class="card prod"><div class="vis"><img src="img/signes/capricorne.webp" alt="" loading="lazy" style="object-position:center 30%"></div><span class="tag">NOUVEAU · JANVIER</span><h3>Horoscope Janvier 2027</h3><div class="prix">3,90 €</div><p>Ton mois semaine par semaine : Nouvelle Lune du 7, Mars qui ralentit, Pleine Lune du 22. 28 pages.</p><br>{buy(JAN,"Je le veux")}</div>
 <div class="card prod"><div class="vis"><img src="img/signes/sagittaire.webp" alt="" loading="lazy"></div><span class="tag">DÉCEMBRE</span><h3>Horoscope Décembre 2026</h3><div class="prix">3,90 €</div><p>Ton mois semaine par semaine, avec la Pleine Lune de la veille de Noël. 29 pages.</p><br>{buy(DEC,"Je le veux")}</div>
 <div class="card prod"><div class="vis"><img src="img/signes/balance.webp" alt="" loading="lazy"></div><span class="tag">NOUVEAU · ASCENDANT</span><h3>Ton ascendant – les 12 expliqués</h3><div class="prix">4,90 €</div><p>Ce que ton ascendant dit de toi (et de tes proches), avec tes dates clés 2027. 51 pages.</p><br>{buy(ASCG,"Je le veux")}</div>
-<div class="card prod" style="border-color:var(--or)"><div class="vis"><img src="img/signes/vierge.webp" alt="" loading="lazy"></div><span class="tag">SUR MESURE</span><h3>Ton portrait astral, écrit pour toi</h3><div class="prix">{PORTRAIT_PRIX}</div><p>Un texte unique avec ton prénom : ton Soleil, ta Lune, ton ascendant, et tes dates clés sur 12 mois avec un conseil pour chacune.</p><br><a class="btn" href="portrait.html">Découvrir</a></div>
+<div class="card prod" style="border-color:var(--or)"><div class="vis"><img src="img/signes/vierge.webp" alt="" loading="lazy"></div><span class="tag">SUR MESURE</span><h3>Ton portrait astral, écrit pour toi</h3><div class="prix">{PORTRAIT_PRIX}</div><p>Un texte unique et personnalisé : ton Soleil, ta Lune, ton ascendant, et tes dates clés sur 12 mois avec un conseil pour chacune.</p><br><a class="btn" href="portrait.html">Découvrir</a></div>
 <div class="card prod"><div class="vis contain"><img src="img/livre-zodiaque-menteurs.webp" alt="Couverture du livre Le Zodiaque des menteurs" loading="lazy"></div><span class="tag">LIVRE · ROMAN</span><h3>Le Zodiaque des menteurs</h3><div class="prix" style="font-size:1.1rem">Tome 1 · Amelle Rozki</div><p>Et si ton voisin était un menteur… ? Un roman à suspense où l'astrologie mène l'enquête.</p><br><a class="btn line" href="{AMAZON}" rel="noopener">Voir sur Amazon</a></div>
 </div></div></section>
 <section class="band alt" id="lune"><div class="wrap"><div class="lune">

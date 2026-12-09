@@ -34,7 +34,7 @@ async function calc(ev){ev.preventDefault();const out=document.getElementById("o
   p.innerHTML='Né·e à <b></b>, ton ascendant est :<div class="res"></div><span></span>';
   p.querySelector("b").textContent=c.name+(c.country?" ("+c.country+")":"");p.querySelector(".res").textContent="✦ "+SG[i];
   p.querySelector("span").textContent="Avec un ascendant "+SG[i]+", ton style est "+TXT[i]+(deg<1||deg>29?" Attention : tu es à la frontière avec le "+SG[deg<1?(i+11)%12:(i+1)%12]+", vérifie ton heure de naissance.":"");
-  out.appendChild(p);document.getElementById("suite").hidden=false;
+  out.appendChild(p);const a=document.createElement("a");a.className="btn line";a.style.marginTop="14px";a.href="ascendants/"+SG[i].normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase()+".html";a.textContent="Ce que ton ascendant "+SG[i]+" dit de toi →";out.appendChild(a);document.getElementById("suite").hidden=false;
  }catch(e){out.textContent="Petit souci de connexion, réessaie dans un instant."}
  return false}
 </script>"""

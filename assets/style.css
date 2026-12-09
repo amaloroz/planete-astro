@@ -103,3 +103,11 @@ footer{background:var(--nuit);border-top:1px solid var(--ligne);padding:46px 0 2
 .raccourcis a{padding:9px 14px;border:1px solid var(--or);border-radius:999px;color:var(--or2);text-decoration:none;font-size:.92rem;background:rgba(11,22,51,.6)}
 .raccourcis a:hover{background:var(--or);color:var(--nuit)}
 @media(max-width:520px){.raccourcis a{flex:1 1 calc(50% - 8px);text-align:center}}
+.paire{display:flex;align-items:center;justify-content:center;gap:14px;margin-bottom:18px}.paire img{width:120px;height:auto;border-radius:12px;border:1px solid var(--ligne)}.paire b{font-family:Cinzel,serif;font-size:2rem;color:var(--or)}
+.scores{display:flex;justify-content:center;gap:28px;flex-wrap:wrap;margin-top:18px}.scores small{display:block;color:var(--or2);letter-spacing:.08em;text-transform:uppercase;font-size:.75rem}
+.coeurs{font-size:1.35rem;color:var(--or);letter-spacing:2px}.coeurs i{font-style:normal;color:rgba(212,175,55,.22)}
+.vedette-conseil{border-color:var(--or)}
+.choix{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center}.choix select{padding:12px 14px;border-radius:999px;border:1px solid var(--or);background:var(--marine);color:#f4efe1;font:inherit}.choix span{color:var(--or);font-family:Cinzel,serif}
+.card.lienc{display:block;text-decoration:none;color:inherit;transition:transform .2s,border-color .2s}.card.lienc:hover{transform:translateY(-3px);border-color:var(--or)}
+.cal .mois table{width:100%;border-collapse:collapse;margin-top:10px;font-size:.92rem}.cal td{padding:7px 4px;border-top:1px solid var(--ligne);vertical-align:top}.cal td:first-child{width:28px}.cal td:last-child{text-align:right;white-space:nowrap;color:var(--or2)}.cal td small{display:block;opacity:.7}.cal tr.ecl td{color:var(--or)}
+@media(max-width:520px){.choix select{flex:1 1 40%}.choix .btn{flex:1 1 100%}.paire img{width:96px}}

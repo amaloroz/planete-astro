@@ -22,17 +22,17 @@ def page(titre, desc, corps, p=""):
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{titre}</title><meta name="description" content="{desc}"><meta name="robots" content="index,follow">
 <meta property="og:title" content="{titre}"><meta property="og:description" content="{desc}"><meta property="og:image" content="https://planeteastro.eu/img/hero.webp">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b1633'/%3E%3Ctext x='16' y='23' font-size='20' text-anchor='middle' fill='%23d4af37'%3E%E2%9C%A6%3C/text%3E%3C/svg%3E">
+<link rel="icon" type="image/png" sizes="48x48" href="{p}img/favicon-48.png"><link rel="icon" type="image/png" sizes="192x192" href="{p}img/favicon-192.png"><link rel="apple-touch-icon" href="{p}img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{p}assets/style.css"></head><body>
 <header><div class="wrap"><a class="logo" href="{p}index.html">✦ Planète Astro</a>
-<nav><a href="{p}index.html#boutique">Boutique</a><a href="{p}portrait.html">Portrait écrit</a><a href="{p}index.html#signes">Les signes</a><a href="{p}ascendant.html">Ton ascendant</a><a class="btn sm" href="{p}index.html#boutique">Guide 2027</a></nav></div></header>
+<nav><a href="{p}index.html#boutique">Boutique</a><a href="{p}portrait.html">Portrait écrit</a><a href="{p}index.html#signes">Les signes</a><a href="{p}horoscope-semaine.html">Horoscope</a><a href="{p}compatibilite/index.html">Compatibilités</a><a href="{p}ascendant.html">Ton ascendant</a><a class="btn sm" href="{p}index.html#boutique">Guide 2027</a></nav></div></header>
 <main>{corps}</main>
 <footer><div class="wrap"><div class="pied">
 <div><b>✦ Planète Astro</b>L'astrologie en mots simples, pour mieux se comprendre au quotidien. Positions des planètes calculées avec la Swiss Ephemeris.</div>
 <div><b>Boutique</b><a href="{GUIDE}">Guide Horoscope 2027</a><a href="{JAN}">Horoscope Janvier 2027</a><a href="{PACK}">Pack 2027</a><a href="{DEC}">Horoscope Décembre 2026</a><a href="{p}portrait.html">Portrait astral écrit</a><a href="{ASCG}">Guide des 12 ascendants</a><a href="{AMAZON}" rel="noopener">Le Zodiaque des menteurs</a></div>
-<div><b>Gratuit</b><a href="{p}ascendant.html">Calcul d'ascendant</a><a href="{p}index.html#lune">Lune du jour</a><a href="{p}index.html#lettre">Lettre du dimanche</a><a href="https://www.tiktok.com/@planete.astro" rel="noopener">TikTok @planete.astro</a></div>
+<div><b>Gratuit</b><a href="{p}ascendant.html">Calcul d'ascendant</a><a href="{p}horoscope-semaine.html">Horoscope de la semaine</a><a href="{p}compatibilite/index.html">Compatibilités</a><a href="{p}calendrier-lunaire-2027.html">Calendrier lunaire 2027</a><a href="{p}index.html#lune">Lune du jour</a><a href="{p}index.html#lettre">Lettre du dimanche</a><a href="https://www.tiktok.com/@planete.astro" rel="noopener">TikTok @planete.astro</a></div>
 <div><b>Contact</b>contact@planeteastro.eu<a href="{p}mentions-legales.html">Mentions légales</a><span style="display:block;margin-top:8px">Paiements sécurisés par Payhip (carte, PayPal).</span></div>
 </div><div class="copy">© 2026 Planète Astro · L'astrologie est un outil de réflexion, pas une prédiction garantie.</div></div></footer>
 <script src="https://payhip.com/payhip.js"></script><script src="{p}assets/site.js"></script></body></html>"""
@@ -57,7 +57,7 @@ INDEX = f"""
 <section class="hero"><div class="wrap">
 <span class="eyebrow">ASTROLOGIE · EN MOTS SIMPLES</span>
 <h1>Ton ciel, enfin expliqué simplement</h1>
-<div class="raccourcis"><a href="ascendant.html">✦ Mon ascendant</a><a href="#signes">♈︎ Mon signe</a><a href="#lune">☾ Lune du jour</a><a href="#boutique">★ Boutique</a><a href="portrait.html">✎ Portrait</a></div>
+<div class="raccourcis"><a href="ascendant.html">✦ Mon ascendant</a><a href="#signes">♈︎ Mon signe</a><a href="horoscope-semaine.html">☾ Horoscope semaine</a><a href="compatibilite/index.html">♡ Compatibilité</a><a href="#boutique">★ Boutique</a><a href="portrait.html">✎ Portrait</a></div>
 <p class="lead">Chaque semaine, ce que les astres disent de ta vie de tous les jours : amour, travail, énergie. Reçois tout de suite ton mini-guide <b>« Ton 2027 en 8 dates »</b>, offert.</p>
 <div class="center">{mailform()}</div>
 <div class="preuves"><span>Gratuit</span><span>1 lettre le dimanche</span><span>Désinscription en un clic</span></div>
@@ -83,6 +83,10 @@ INDEX = f"""
 <div class="moon" id="moon"><i></i></div>
 <div><span class="eyebrow" id="l-date">LUNE DU JOUR</span><h2 id="l-titre">Lune du jour</h2><p id="l-txt"></p><small class="n" id="l-next"></small></div>
 </div></div></section>
+<section class="band"><div class="wrap"><div class="center"><span class="eyebrow">GRATUIT</span><h2>À lire tout de suite</h2></div>
+<div class="grid3" style="margin-top:22px"><a class="card lienc" href="horoscope-semaine.html"><span class="tag">CHAQUE SEMAINE</span><h3>Horoscope de la semaine</h3><p>Les dates de la semaine et ton jour fort, pour les 12 signes.</p></a>
+<a class="card lienc" href="compatibilite/index.html"><span class="tag">78 DUOS</span><h3>Êtes-vous compatibles ?</h3><p>Amour, amitié, travail : ce qui vous rapproche et ce qui coince.</p></a>
+<a class="card lienc" href="calendrier-lunaire-2027.html"><span class="tag">PDF OFFERT</span><h3>Calendrier lunaire 2027</h3><p>Toutes les Nouvelles et Pleines Lunes, avec le signe et l'heure.</p></a></div></div></section>
 <section class="band" id="signes"><div class="wrap">
 <div class="center"><span class="eyebrow">LES 12 SIGNES</span><h2>Trouve ton signe</h2><p class="lead">Ce qui te rend unique, en amour comme au travail.</p></div>
 <div class="signes">{signes_grid}</div></div></section>
@@ -118,7 +122,7 @@ for n,g,d,el,pl,portrait,forces,travers,amour,travail,duos in S:
 <section class="band"><div class="wrap duo">
 <div class="card"><span class="tag">GUIDE 2027</span><h3>Ton année 2027, {n}</h3><p>Amour, travail, argent, mois par mois et 5 dates clés pour le {n}.</p><div class="prix">7,90 €</div>{buy(GUIDE,"Je veux mon guide 2027")}</div>
 <div class="card"><span class="tag">SUR MESURE</span><h3>Va plus loin que ton signe</h3><p>Ton portrait astral écrit pour toi : Soleil, Lune et ascendant réunis.</p><div class="prix">{PORTRAIT_PRIX}</div><a class="btn line" href="../portrait.html">Découvrir le portrait</a></div>
-</div><p class="center" style="margin-top:22px">Ses meilleurs duos : {" · ".join(lien(x) for x in duos)} · <a href="../ascendant.html">Calcule ton ascendant</a></p></section>
+</div><p class="center" style="margin-top:22px">Ses meilleurs duos : {" · ".join(f'<a href="../compatibilite/{"-".join(slug(y) for y in sorted([n,x], key=[q[0] for q in S].index))}.html">{n} et {x}</a>' for x in duos)} · <a href="../compatibilite/index.html">Toutes les compatibilités</a> · <a href="../ascendants/{slug(n)}.html">Ascendant {n}</a> · <a href="../ascendant.html">Calcule ton ascendant</a></p></section>
 {MAIL}"""
     open(f"{R}/signes/{slug(n)}.html","w").write(page(f"{n} ({d}) : caractère, amour, travail – Planète Astro",
         f"Le {n} en mots simples : ses forces, ses petits travers, en amour, au travail et ses meilleurs duos.", c, "../"))
@@ -170,9 +174,11 @@ ML = """<section class="band"><div class="wrap" style="max-width:820px"><div cla
 open(f"{R}/mentions-legales.html","w").write(page("Mentions légales – Planète Astro","Mentions légales du site Planète Astro.",ML))
 print("ok")
 
+exec(open(os.path.join(os.path.dirname(__file__),"extras.py")).read())
+
 # ---------- SEO ----------
 import datetime
-urls=["","ascendant.html","portrait.html","mentions-legales.html"]+[f"signes/{slug(n)}.html" for n,*_ in S]
+urls=["","ascendant.html","portrait.html","mentions-legales.html"]+[f"signes/{slug(n)}.html" for n,*_ in S]+[u.replace("/index.html","/") for u in EXTRA_URLS]
 today=datetime.date.today().isoformat()
 open(f"{R}/sitemap.xml","w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+"".join(f"<url><loc>https://planeteastro.eu/{u}</loc><lastmod>{today}</lastmod></url>\n" for u in urls)+"</urlset>\n")
 open(f"{R}/robots.txt","w").write("User-agent: *\nAllow: /\nSitemap: https://planeteastro.eu/sitemap.xml\n")
@@ -183,10 +189,10 @@ LD = {"@context":"https://schema.org","@graph":[
  {"@type":"WebSite","name":"Planète Astro","url":"https://planeteastro.eu/","inLanguage":"fr"},
  {"@type":"Organization","name":"Planète Astro","url":"https://planeteastro.eu/","logo":"https://planeteastro.eu/img/hero.webp",
   "sameAs":["https://www.tiktok.com/@planete.astro","https://payhip.com/PlaneteAstro"]}]}
-for f in glob.glob(f"{R}/*.html")+glob.glob(f"{R}/signes/*.html"):
+for f in glob.glob(f"{R}/**/*.html",recursive=True):
     rel=f[len(R)+1:]
     if rel.startswith("google"): continue
-    url="https://planeteastro.eu/"+("" if rel=="index.html" else rel)
+    url="https://planeteastro.eu/"+("" if rel=="index.html" else rel.replace("index.html",""))
     h=open(f).read()
     if 'rel="canonical"' in h: continue
     extra=f'<link rel="canonical" href="{url}"><meta property="og:url" content="{url}">'

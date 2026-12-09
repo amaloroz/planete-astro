@@ -1,0 +1,25 @@
+{
+ "du": "14 décembre", "au": "20 décembre 2026",
+ "intro": "Une semaine plus douce avant les fêtes. Vénus en Scorpion rend l'amour intense (et un peu jaloux), Mars en Vierge pousse à ranger et finir ce qui traîne. Mercure en Sagittaire délie les langues : on dit ce qu'on pense.",
+ "dates": [
+  ["Lun 14", "Lune en Verseau : envie de voir ses amis, d'idées neuves."],
+  ["Mar 15 → jeu 17", "Lune en Poissons : intuition forte, besoin de calme et de cocon."],
+  ["Jeu 17 à 6h42", "Premier quartier de Lune en Poissons : le bon moment pour trancher une hésitation."],
+  ["Ven 18 → sam 19", "Lune en Bélier : regain d'énergie, envie de bouger et de décider vite."],
+  ["Dim 20", "Lune en Taureau : repos, bon repas, plaisirs simples."]
+ ],
+ "signes": {
+  "Bélier": ["Tu ranges, tu finis, tu coches ta liste : Mars en Vierge te rend efficace. En amour, une discussion franche remet les choses à plat.", "vendredi 18"],
+  "Taureau": ["Vénus en face de ton signe rend une relation très intense : jalousie ou passion, à toi de choisir. Garde dimanche pour toi.", "dimanche 20"],
+  "Gémeaux": ["Mercure en face de toi : quelqu'un te dit ses quatre vérités. Écoute avant de répondre, ça t'évitera une dispute.", "lundi 14"],
+  "Cancer": ["Semaine douce pour le cœur : la Lune en Poissons t'apaise. Une confidence ou un message attendu arrive en milieu de semaine.", "mercredi 16"],
+  "Lion": ["Tu as envie de briller avant les fêtes, mais ta famille te réclame. Fin de semaine pleine d'énergie pour tes projets.", "vendredi 18"],
+  "Vierge": ["Mars dans ton signe : tu abats un travail énorme. Ne t'épuise pas à tout faire seul(e), délègue au moins une tâche.", "dimanche 20"],
+  "Balance": ["Côté argent, une dépense de fête se discute. Lundi, une sortie entre amis te fait un bien fou.", "lundi 14"],
+  "Scorpion": ["Vénus chez toi : tu es magnétique, on te remarque. Une déclaration ou un rapprochement est possible.", "mercredi 16"],
+  "Sagittaire": ["C'est ta saison : tu as la parole facile et on t'écoute. Parfait pour proposer une idée ou un voyage.", "vendredi 18"],
+  "Capricorne": ["Semaine de préparation avant ton anniversaire : tu fais le tri, dans tes affaires comme dans ta tête.", "dimanche 20"],
+  "Verseau": ["Lundi la Lune est chez toi : tu as la cote auprès de tes amis. Un projet de groupe prend forme.", "lundi 14"],
+  "Poissons": ["La Lune passe chez toi en milieu de semaine : ton intuition voit juste. Jeudi matin, prends la décision qui t'attendait.", "jeudi 17"]
+ }
+}

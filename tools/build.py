@@ -57,7 +57,7 @@ INDEX = f"""
 <section class="hero"><div class="wrap">
 <span class="eyebrow">ASTROLOGIE · EN MOTS SIMPLES</span>
 <h1>Ton ciel, enfin expliqué simplement</h1>
-<nav class="raccourcis"><a href="ascendant.html">✦ Mon ascendant</a><a href="#signes">♈ Mon signe</a><a href="#lune">☾ Lune du jour</a><a href="#boutique">★ Boutique</a><a href="portrait.html">✍ Portrait</a></nav>
+<div class="raccourcis"><a href="ascendant.html">✦ Mon ascendant</a><a href="#signes">♈︎ Mon signe</a><a href="#lune">☾ Lune du jour</a><a href="#boutique">★ Boutique</a><a href="portrait.html">✎ Portrait</a></div>
 <p class="lead">Chaque semaine, ce que les astres disent de ta vie de tous les jours : amour, travail, énergie. Reçois tout de suite ton mini-guide <b>« Ton 2027 en 8 dates »</b>, offert.</p>
 <div class="center">{mailform()}</div>
 <div class="preuves"><span>Gratuit</span><span>1 lettre le dimanche</span><span>Désinscription en un clic</span></div>

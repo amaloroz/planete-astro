@@ -50,7 +50,7 @@ small.n{display:block;color:var(--mut);font-size:.85rem;margin-top:10px}
 .confiance span{color:var(--mut);font-size:.9rem}
 /* Cartes */
 .card{background:linear-gradient(180deg,var(--marine2),#0d1838);border:1px solid var(--ligne);border-radius:18px;padding:26px}
-.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
 .duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
 .tag{display:inline-block;font-size:.72rem;letter-spacing:1.5px;border:1px solid var(--or);border-radius:999px;padding:3px 12px;color:var(--or2);margin-bottom:12px;font-family:Cinzel,serif}
 .prix{font-size:1.6rem;color:var(--or2);font-weight:700;margin:8px 0 14px}

@@ -6,7 +6,7 @@ from asc_block import ASC
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 slug = lambda s: unicodedata.normalize("NFD", s).encode("ascii", "ignore").decode().lower()
 
-GUIDE = "https://payhip.com/b/Wjch3"; DEC = "https://payhip.com/b/wf3Kh"
+GUIDE = "https://payhip.com/b/Wjch3"; DEC = "https://payhip.com/b/wf3Kh"; JAN = "https://payhip.com/b/6XRQC"; PACK = "https://payhip.com/b/k74LT"
 AMAZON = "https://amzn.eu/d/0aCrNgpk"
 PORTRAIT = "mailto:contact@planeteastro.eu?subject=Commande%20portrait%20astral%20%C3%A9crit"  # remplacé par le lien Payhip dès que le produit existe
 PORTRAIT_PRIX = "29 €"
@@ -31,7 +31,7 @@ def page(titre, desc, corps, p=""):
 <main>{corps}</main>
 <footer><div class="wrap"><div class="pied">
 <div><b>✦ Planète Astro</b>L'astrologie en mots simples, pour mieux se comprendre au quotidien. Positions des planètes calculées avec la Swiss Ephemeris.</div>
-<div><b>Boutique</b><a href="{GUIDE}">Guide Horoscope 2027</a><a href="{DEC}">Horoscope Décembre 2026</a><a href="{p}portrait.html">Portrait astral écrit</a><a href="{AMAZON}" rel="noopener">Le Zodiaque des menteurs</a></div>
+<div><b>Boutique</b><a href="{GUIDE}">Guide Horoscope 2027</a><a href="{JAN}">Horoscope Janvier 2027</a><a href="{PACK}">Pack 2027</a><a href="{DEC}">Horoscope Décembre 2026</a><a href="{p}portrait.html">Portrait astral écrit</a><a href="{AMAZON}" rel="noopener">Le Zodiaque des menteurs</a></div>
 <div><b>Gratuit</b><a href="{p}ascendant.html">Calcul d'ascendant</a><a href="{p}index.html#lune">Lune du jour</a><a href="{p}index.html#lettre">Lettre du dimanche</a><a href="https://www.tiktok.com/@planete.astro" rel="noopener">TikTok @planete.astro</a></div>
 <div><b>Contact</b>contact@planeteastro.eu<a href="{p}mentions-legales.html">Mentions légales</a><span style="display:block;margin-top:8px">Paiements sécurisés par Payhip (carte, PayPal).</span></div>
 </div><div class="copy">© 2026 Planète Astro · L'astrologie est un outil de réflexion, pas une prédiction garantie.</div></div></footer>
@@ -69,9 +69,10 @@ INDEX = f"""
 <div><span class="tag">NOUVEAU · ANNÉE 2027</span><h2 style="margin-bottom:6px">Horoscope 2027 – le guide complet des 12 signes</h2>
 <div class="prix">7,90 €</div>
 <ul class="l"><li>Ton année signe par signe : amour, travail, argent, énergie</li><li>Le mois par mois et tes 5 dates clés</li><li>Le calendrier 2027 : Lunes, éclipses, rétrogrades</li><li>80 pages, lisibles sur téléphone, en mots simples</li></ul>
-{buy(GUIDE,"Je veux mon guide 2027")}
-<p class="paiement">Paiement sécurisé · Téléchargement immédiat · PDF à usage personnel</p></div></div>
+<div style="display:flex;flex-wrap:wrap;gap:10px">{buy(GUIDE,"Je veux mon guide 2027")}{buy(PACK,"Pack Guide + Janvier – 9,90 €","btn line")}</div>
+<p class="paiement">Pack : 9,90 € au lieu de 11,80 € · Paiement sécurisé · Téléchargement immédiat · PDF à usage personnel</p></div></div>
 <div class="grid3">
+<div class="card prod"><div class="vis"><img src="img/signes/capricorne.webp" alt="" loading="lazy" style="object-position:center 30%"></div><span class="tag">NOUVEAU · JANVIER</span><h3>Horoscope Janvier 2027</h3><div class="prix">3,90 €</div><p>Ton mois semaine par semaine : Nouvelle Lune du 7, Mars qui ralentit, Pleine Lune du 22. 28 pages.</p><br>{buy(JAN,"Je le veux")}</div>
 <div class="card prod"><div class="vis"><img src="img/signes/sagittaire.webp" alt="" loading="lazy"></div><span class="tag">DÉCEMBRE</span><h3>Horoscope Décembre 2026</h3><div class="prix">3,90 €</div><p>Ton mois semaine par semaine, avec la Pleine Lune de la veille de Noël. 29 pages.</p><br>{buy(DEC,"Je le veux")}</div>
 <div class="card prod" style="border-color:var(--or)"><div class="vis"><img src="img/signes/vierge.webp" alt="" loading="lazy"></div><span class="tag">SUR MESURE</span><h3>Ton portrait astral, écrit pour toi</h3><div class="prix">{PORTRAIT_PRIX}</div><p>Un texte unique, rédigé à partir de ta date, ton heure et ton lieu de naissance : ton Soleil, ta Lune, ton ascendant et ce qu'ils disent de toi.</p><br><a class="btn" href="portrait.html">Découvrir</a></div>
 <div class="card prod"><div class="vis contain"><img src="img/livre-zodiaque-menteurs.webp" alt="Couverture du livre Le Zodiaque des menteurs" loading="lazy"></div><span class="tag">LIVRE · ROMAN</span><h3>Le Zodiaque des menteurs</h3><div class="prix" style="font-size:1.1rem">Tome 1 · Amelle Rozki</div><p>Et si ton voisin était un menteur… ? Un roman à suspense où l'astrologie mène l'enquête.</p><br><a class="btn line" href="{AMAZON}" rel="noopener">Voir sur Amazon</a></div>

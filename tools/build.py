@@ -6,7 +6,7 @@ from asc_block import ASC
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 slug = lambda s: unicodedata.normalize("NFD", s).encode("ascii", "ignore").decode().lower()
 
-GUIDE = "https://payhip.com/b/Wjch3"; DEC = "https://payhip.com/b/wf3Kh"; JAN = "https://payhip.com/b/6XRQC"; PACK = "https://payhip.com/b/k74LT"
+GUIDE = "https://payhip.com/b/Wjch3"; DEC = "https://payhip.com/b/wf3Kh"; JAN = "https://payhip.com/b/6XRQC"; PACK = "https://payhip.com/order?link=k74LT"
 AMAZON = "https://amzn.eu/d/0aCrNgpk"
 PORTRAIT = "mailto:contact@planeteastro.eu?subject=Commande%20portrait%20astral%20%C3%A9crit"  # remplacé par le lien Payhip dès que le produit existe
 PORTRAIT_PRIX = "29 €"

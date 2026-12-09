@@ -176,3 +176,19 @@ urls=["","ascendant.html","portrait.html","mentions-legales.html"]+[f"signes/{sl
 today=datetime.date.today().isoformat()
 open(f"{R}/sitemap.xml","w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+"".join(f"<url><loc>https://planeteastro.eu/{u}</loc><lastmod>{today}</lastmod></url>\n" for u in urls)+"</urlset>\n")
 open(f"{R}/robots.txt","w").write("User-agent: *\nAllow: /\nSitemap: https://planeteastro.eu/sitemap.xml\n")
+
+# SEO : URL canonique + données structurées (ajouté en fin de génération)
+import glob, json as _j
+LD = {"@context":"https://schema.org","@graph":[
+ {"@type":"WebSite","name":"Planète Astro","url":"https://planeteastro.eu/","inLanguage":"fr"},
+ {"@type":"Organization","name":"Planète Astro","url":"https://planeteastro.eu/","logo":"https://planeteastro.eu/img/hero.webp",
+  "sameAs":["https://www.tiktok.com/@planete.astro","https://payhip.com/PlaneteAstro"]}]}
+for f in glob.glob(f"{R}/*.html")+glob.glob(f"{R}/signes/*.html"):
+    rel=f[len(R)+1:]
+    if rel.startswith("google"): continue
+    url="https://planeteastro.eu/"+("" if rel=="index.html" else rel)
+    h=open(f).read()
+    if 'rel="canonical"' in h: continue
+    extra=f'<link rel="canonical" href="{url}"><meta property="og:url" content="{url}">'
+    if rel=="index.html": extra+='<script type="application/ld+json">'+_j.dumps(LD,ensure_ascii=False)+'</script>'
+    open(f,"w").write(h.replace("</head>",extra+"</head>",1))

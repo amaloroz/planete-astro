@@ -111,3 +111,4 @@ footer{background:var(--nuit);border-top:1px solid var(--ligne);padding:46px 0 2
 .card.lienc{display:block;text-decoration:none;color:inherit;transition:transform .2s,border-color .2s}.card.lienc:hover{transform:translateY(-3px);border-color:var(--or)}
 .cal .mois table{width:100%;border-collapse:collapse;margin-top:10px;font-size:.92rem}.cal td{padding:7px 4px;border-top:1px solid var(--ligne);vertical-align:top}.cal td:first-child{width:28px}.cal td:last-child{text-align:right;white-space:nowrap;color:var(--or2)}.cal td small{display:block;opacity:.7}.cal tr.ecl td{color:var(--or)}
 @media(max-width:520px){.choix select{flex:1 1 40%}.choix .btn{flex:1 1 100%}.paire img{width:96px}}
+form.mail.chance select{flex:1 1 100%;min-height:50px;padding:12px 18px;border-radius:999px;border:1px solid var(--or);background:#060c22cc;color:var(--txt);font:16px Lora,serif}

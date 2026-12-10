@@ -6,6 +6,7 @@ function inscrire(e){
  var d=new FormData();d.append("fields[email]",i.value);d.append("ml-submit","1");d.append("anticsrf","true");
  var b=f.querySelector("button");if(b){b.disabled=true;b.textContent="Envoi…";}
  fetch(ML_URL,{method:"POST",body:d,mode:"no-cors"}).then(function(){
+  if(f.dataset.chance){var sg=f.querySelector("select").value;f.innerHTML="<p><b>C'est noté ✦</b><br>Voici tes 5 jours de chance :</p><p><a class=\"btn\" href=\"assets/chance/chance-2027-"+sg+".pdf\" download>Télécharger mon PDF</a></p><p><small>Ta lettre du dimanche arrive aussi par e-mail.</small></p>";return}
   f.innerHTML="<p><b>C'est noté ✦</b><br>Ton mini-guide arrive dans ta boîte mail d'ici quelques minutes. (Pense à regarder dans les spams ou l'onglet Promotions.)</p>";
  }).catch(function(){if(b){b.disabled=false;b.textContent="Réessayer";}});
  return false}

@@ -97,3 +97,18 @@ CAL = f"""<section class="band center"><div class="wrap"><span class="eyebrow">G
 <div class="card"><span class="tag">SUR MESURE</span><h3>Tes dates à toi</h3><p>Ton portrait astral écrit pour toi, avec tes dates clés sur 12 mois.</p><div class="prix">{PORTRAIT_PRIX}</div><a class="btn line" href="portrait.html">Découvrir le portrait</a></div></div></section>{MAIL}"""
 W("calendrier-lunaire-2027.html", "Calendrier lunaire 2027 gratuit (heures de Paris) – Planète Astro",
   "Calendrier lunaire 2027 : Nouvelles Lunes, Pleines Lunes, quartiers et éclipses avec le signe et l'heure exacte. PDF gratuit à télécharger.", CAL, "")
+
+# ---------- Aimant « Tes 5 jours de chance 2027 » (10/12) — PDF générés par tools/chance_pdf.py ----------
+_opts = "".join(f'<option value="{slug(n)}">{n}</option>' for n in NOMS)
+W("chance.html", "Tes 5 jours de chance en 2027 – PDF gratuit | Planète Astro",
+  "Reçois gratuitement tes 5 jours de chance 2027 pour ton signe : amour, argent, nouveau départ. Dates calculées.",
+  f"""<section class="hero"><div class="wrap center">
+<span class="eyebrow">CADEAU · PDF GRATUIT</span>
+<h1>Tes 5 jours de chance en 2027</h1>
+<p class="lead">Amour, argent, nouveau départ : les 5 dates de 2027 où le ciel est avec toi, calculées pour ton signe, avec un conseil simple pour chacune.</p>
+<form class="mail chance" data-chance="1" onsubmit="return inscrire(event)">
+<select name="signe" aria-label="Ton signe" required>{_opts}</select>
+<input type="email" required placeholder="Ton adresse e-mail" aria-label="Adresse e-mail"><button class="btn">Je reçois mes 5 dates</button></form>
+<small class="n">Gratuit · Tu reçois aussi la lettre du dimanche · Désinscription en un clic</small>
+</div></section>
+<section class="band alt"><div class="wrap center"><h2>Envie de tout ton 2027 ?</h2><p class="lead">Le Guide Horoscope 2027 : mois par mois, amour, travail, argent, 80 pages.</p>{buy(GUIDE, "Le Guide 2027 – 7,90 €")}</div></section>""", p="")

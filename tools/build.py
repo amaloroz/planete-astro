@@ -35,7 +35,7 @@ def page(titre, desc, corps, p=""):
 <div><b>Gratuit</b><a href="{p}chance.html">Tes 5 jours de chance 2027</a><a href="{p}ascendant.html">Calcul d'ascendant</a><a href="{p}horoscope-semaine.html">Horoscope de la semaine</a><a href="{p}compatibilite/index.html">Compatibilités</a><a href="{p}calendrier-lunaire-2027.html">Calendrier lunaire 2027</a><a href="{p}index.html#lune">Lune du jour</a><a href="{p}index.html#lettre">Lettre du dimanche</a><a href="https://www.tiktok.com/@planete.astro" rel="noopener">TikTok @planete.astro</a></div>
 <div><b>Contact</b>contact@planeteastro.eu<a href="{p}mentions-legales.html">Mentions légales</a><span style="display:block;margin-top:8px">Paiements sécurisés par Payhip (carte, PayPal).</span></div>
 </div><div class="copy">© 2026 Planète Astro · L'astrologie est un outil de réflexion, pas une prédiction garantie.</div></div></footer>
-<script src="https://payhip.com/payhip.js"></script><script src="{p}assets/site.js"></script></body></html>"""
+<script src="https://payhip.com/payhip.js"></script><script src="{p}assets/site.js?v=2"></script></body></html>"""
 
 def mailform(txt="Je reçois mon guide"):
     return f'<form class="mail" onsubmit="return inscrire(event)"><input type="email" required placeholder="Ton adresse e-mail" aria-label="Adresse e-mail"><button class="btn">{txt}</button></form>'

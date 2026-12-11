@@ -57,12 +57,18 @@ INDEX = f"""
 <section class="hero"><div class="wrap">
 <span class="eyebrow">ASTROLOGIE · EN MOTS SIMPLES</span>
 <h1>Ton ciel, enfin expliqué simplement</h1>
-<div class="raccourcis"><a href="ascendant.html">✦ Mon ascendant</a><a href="#signes">♈︎ Mon signe</a><a href="horoscope-semaine.html">☾ Horoscope semaine</a><a href="compatibilite/index.html">♡ Compatibilité</a><a href="#boutique">★ Boutique</a><a href="portrait.html">✎ Portrait</a></div>
+<div class="raccourcis"><a href="chance.html"><b>🍀 Mes jours de chance 2027</b></a><a href="ascendant.html">✦ Mon ascendant</a><a href="#signes">♈︎ Mon signe</a><a href="horoscope-semaine.html">☾ Horoscope semaine</a><a href="compatibilite/index.html">♡ Compatibilité</a><a href="#boutique">★ Boutique</a><a href="portrait.html">✎ Portrait</a></div>
 <p class="lead">Chaque semaine, ce que les astres disent de ta vie de tous les jours : amour, travail, énergie. Reçois tout de suite ton mini-guide <b>« Ton 2027 en 8 dates »</b>, offert.</p>
 <div class="center">{mailform()}</div>
 <div class="preuves"><span>Gratuit</span><span>1 lettre le dimanche</span><span>Désinscription en un clic</span></div>
 </div></section>
 {CONF}
+<section class="band alt" id="chance"><div class="wrap center">
+<span class="eyebrow">CADEAU · GRATUIT</span><h2>🍀 Tes 5 jours de chance en 2027</h2>
+<p class="lead">Les 5 dates de l'année où le ciel te donne un coup de pouce, calculées pour ton signe : amour, argent, nouveaux départs. Ton PDF s'affiche tout de suite.</p>
+<p><a class="btn" href="chance.html">Je découvre mes 5 jours de chance</a></p>
+<p><small>Tu viens de TikTok et tu as écrit CHANCE ? C'est ici ✨</small></p>
+</div></section>
 <section class="band" id="boutique"><div class="wrap">
 <div class="center"><span class="eyebrow">LA BOUTIQUE</span><h2>Les guides Planète Astro</h2><p class="lead">Des PDF clairs, faits pour être lus sur téléphone, avec de vraies dates calculées.</p></div>
 <div class="card vedette" style="margin-bottom:22px">

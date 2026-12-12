@@ -204,3 +204,10 @@ for f in glob.glob(f"{R}/**/*.html",recursive=True):
     extra=f'<link rel="canonical" href="{url}"><meta property="og:url" content="{url}">'
     if rel=="index.html": extra+='<script type="application/ld+json">'+_j.dumps(LD,ensure_ascii=False)+'</script>'
     open(f,"w").write(h.replace("</head>",extra+"</head>",1))
+
+# Compteur de visites GoatCounter (sans cookies, pas de bandeau RGPD) — compte « planeteastro »
+GC='<script data-goatcounter="https://planeteastro.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>'
+for f in glob.glob(f"{R}/**/*.html",recursive=True):
+    if f[len(R)+1:].startswith("google"): continue
+    h=open(f).read()
+    if "goatcounter" not in h: open(f,"w").write(h.replace("</head>",GC+"</head>",1))

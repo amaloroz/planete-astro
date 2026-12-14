@@ -21,3 +21,8 @@ function inscrire(e){
 document.querySelectorAll("form.mail").forEach(function(f){var h=document.createElement("input");h.name="site";h.tabIndex=-1;h.autocomplete="off";h.style.cssText="position:absolute;left:-9999px";h.setAttribute("aria-hidden","true");f.appendChild(h)});
 
 function compat(f){var o=["belier","taureau","gemeaux","cancer","lion","vierge","balance","scorpion","sagittaire","capricorne","verseau","poissons"],a=f.elements.a.value,b=f.elements.b.value;if(o.indexOf(a)>o.indexOf(b)){var t=a;a=b;b=t}location.href=f.getAttribute("data-p")+"compatibilite/"+a+"-"+b+".html";return false}
+
+/* Barre du jour (toutes les pages) */
+(function(){var d=document.getElementById("tb-date");if(!d)return;
+d.textContent="✦ "+new Date().toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
+fetch("/data/jour.json").then(function(r){return r.json()}).then(function(L){document.getElementById("tb-lune").textContent="☾ "+L.phase+" en "+L.signe}).catch(function(){});})();

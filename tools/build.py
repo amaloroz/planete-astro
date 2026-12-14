@@ -25,17 +25,19 @@ def page(titre, desc, corps, p=""):
 <link rel="icon" type="image/png" sizes="48x48" href="{p}img/favicon-48.png"><link rel="icon" type="image/png" sizes="192x192" href="{p}img/favicon-192.png"><link rel="apple-touch-icon" href="{p}img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{p}assets/style.css"></head><body>
+<link rel="stylesheet" href="{p}assets/style.css?v=3"></head><body>
+<div class="topbar"><div class="wrap"><span id="tb-date">✦ L'horoscope en mots simples</span><span id="tb-lune"></span><a href="{p}index.html#boutique">Nouveau : Guide 2027 ✦</a></div></div>
 <header><div class="wrap"><a class="logo" href="{p}index.html">✦ Planète Astro</a>
-<nav><a href="{p}index.html#boutique">Boutique</a><a href="{p}portrait.html">Portrait écrit</a><a href="{p}index.html#signes">Les signes</a><a href="{p}horoscope-semaine.html">Horoscope</a><a href="{p}compatibilite/index.html">Compatibilités</a><a href="{p}ascendant.html">Ton ascendant</a><a class="btn sm" href="{p}index.html#boutique">Guide 2027</a></nav></div></header>
+<nav><a href="{p}horoscope-semaine.html">Horoscope</a><a href="{p}index.html#signes">Signes</a><a href="{p}compatibilite/index.html">Compatibilité</a><a href="{p}ascendant.html">Ascendant</a><a href="{p}chance.html">Chance 2027</a><a href="{p}portrait.html">Portrait</a><a href="{p}index.html#boutique">Boutique</a></nav><a class="btn sm" href="{p}index.html#boutique">Guide 2027</a></div></header>
 <main>{corps}</main>
 <footer><div class="wrap"><div class="pied">
 <div><b>✦ Planète Astro</b>L'astrologie en mots simples, pour mieux se comprendre au quotidien. Positions des planètes calculées avec la Swiss Ephemeris.</div>
 <div><b>Boutique</b><a href="{GUIDE}">Guide Horoscope 2027</a><a href="{JAN}">Horoscope Janvier 2027</a><a href="{PACK}">Pack 2027</a><a href="{DEC}">Horoscope Décembre 2026</a><a href="{p}portrait.html">Portrait astral écrit</a><a href="{ASCG}">Guide des 12 ascendants</a><a href="{AMAZON}" rel="noopener">Le Zodiaque des menteurs</a></div>
 <div><b>Gratuit</b><a href="{p}chance.html">Tes 5 jours de chance 2027</a><a href="{p}ascendant.html">Calcul d'ascendant</a><a href="{p}horoscope-semaine.html">Horoscope de la semaine</a><a href="{p}compatibilite/index.html">Compatibilités</a><a href="{p}calendrier-lunaire-2027.html">Calendrier lunaire 2027</a><a href="{p}index.html#lune">Lune du jour</a><a href="{p}index.html#lettre">Lettre du dimanche</a><a href="https://www.tiktok.com/@planete.astro" rel="noopener">TikTok @planete.astro</a></div>
+<div><b>Horoscope par signe</b><span class="pied-signes">{"".join(f'<a href="{p}horoscope-semaine.html#{slug(n)}">{g}&#xFE0E; {n}</a>' for n,g,*_ in S)}</span></div>
 <div><b>Contact</b>contact@planeteastro.eu<a href="{p}mentions-legales.html">Mentions légales</a><span style="display:block;margin-top:8px">Paiements sécurisés par Payhip (carte, PayPal).</span></div>
 </div><div class="copy">© 2026 Planète Astro · L'astrologie est un outil de réflexion, pas une prédiction garantie.</div></div></footer>
-<script src="https://payhip.com/payhip.js"></script><script src="{p}assets/site.js?v=2"></script></body></html>"""
+<script src="https://payhip.com/payhip.js"></script><script src="{p}assets/site.js?v=3"></script></body></html>"""
 
 def mailform(txt="Je reçois mon guide"):
     return f'<form class="mail" onsubmit="return inscrire(event)"><input type="email" required placeholder="Ton adresse e-mail" aria-label="Adresse e-mail"><button class="btn">{txt}</button></form>'
@@ -52,66 +54,7 @@ CONF = f"""<section class="band alt" style="padding-block:34px"><div class="wrap
 </div></section>"""
 
 # ---------- Accueil ----------
-signes_grid = "".join(f'<a class="signe" href="signes/{slug(n)}.html"><img src="img/signes/{slug(n)}.webp" alt="{n}" loading="lazy" width="272" height="409"><span>{d}</span></a>' for n,g,d,*_ in S)
-INDEX = f"""
-<section class="hero"><div class="wrap">
-<span class="eyebrow">ASTROLOGIE · EN MOTS SIMPLES</span>
-<h1>Ton ciel, enfin expliqué simplement</h1>
-<div class="raccourcis"><a href="chance.html"><b>🍀 Mes jours de chance 2027</b></a><a href="ascendant.html">✦ Mon ascendant</a><a href="#signes">♈︎ Mon signe</a><a href="horoscope-semaine.html">☾ Horoscope semaine</a><a href="compatibilite/index.html">♡ Compatibilité</a><a href="#boutique">★ Boutique</a><a href="portrait.html">✎ Portrait</a></div>
-<p class="lead">Chaque semaine, ce que les astres disent de ta vie de tous les jours : amour, travail, énergie. Reçois tout de suite ton mini-guide <b>« Ton 2027 en 8 dates »</b>, offert.</p>
-<div class="center">{mailform()}</div>
-<div class="preuves"><span>Gratuit</span><span>1 lettre le dimanche</span><span>Désinscription en un clic</span></div>
-</div></section>
-{CONF}
-<section class="band alt" id="chance"><div class="wrap center">
-<span class="eyebrow">CADEAU · GRATUIT</span><h2>🍀 Tes 5 jours de chance en 2027</h2>
-<p class="lead">Les 5 dates de l'année où le ciel te donne un coup de pouce, calculées pour ton signe : amour, argent, nouveaux départs. Ton PDF s'affiche tout de suite.</p>
-<p><a class="btn" href="chance.html">Je découvre mes 5 jours de chance</a></p>
-<p><small>Tu viens de TikTok et tu as écrit CHANCE ? C'est ici ✨</small></p>
-</div></section>
-<section class="band" id="boutique"><div class="wrap">
-<div class="center"><span class="eyebrow">LA BOUTIQUE</span><h2>Les guides Planète Astro</h2><p class="lead">Des PDF clairs, faits pour être lus sur téléphone, avec de vraies dates calculées.</p></div>
-<div class="card vedette" style="margin-bottom:22px">
-<div class="couv"><img src="img/signes/capricorne.webp" alt=""><b>2027</b><i>HOROSCOPE · 12 SIGNES</i><i style="font-size:.7rem;margin-top:14px">PLANÈTE ASTRO</i></div>
-<div><span class="tag">NOUVEAU · ANNÉE 2027</span><h2 style="margin-bottom:6px">Horoscope 2027 – le guide complet des 12 signes</h2>
-<div class="prix">7,90 €</div>
-<ul class="l"><li>Ton année signe par signe : amour, travail, argent, énergie</li><li>Le mois par mois et tes 5 dates clés</li><li>Le calendrier 2027 : Lunes, éclipses, rétrogrades</li><li>80 pages, lisibles sur téléphone, en mots simples</li></ul>
-<div style="display:flex;flex-wrap:wrap;gap:10px">{buy(GUIDE,"Je veux mon guide 2027")}{buy(PACK,"Pack Guide + Janvier – 9,90 €","btn line")}</div>
-<p class="paiement">Pack : 9,90 € au lieu de 11,80 € · Paiement sécurisé · Téléchargement immédiat · PDF à usage personnel</p></div></div>
-<div class="grid3">
-<div class="card prod"><div class="vis"><img src="img/signes/capricorne.webp" alt="" loading="lazy" style="object-position:center 30%"></div><span class="tag">NOUVEAU · JANVIER</span><h3>Horoscope Janvier 2027</h3><div class="prix">3,90 €</div><p>Ton mois semaine par semaine : Nouvelle Lune du 7, Mars qui ralentit, Pleine Lune du 22. 28 pages.</p><br>{buy(JAN,"Je le veux")}</div>
-<div class="card prod"><div class="vis"><img src="img/signes/sagittaire.webp" alt="" loading="lazy"></div><span class="tag">DÉCEMBRE</span><h3>Horoscope Décembre 2026</h3><div class="prix">3,90 €</div><p>Ton mois semaine par semaine, avec la Pleine Lune de la veille de Noël. 29 pages.</p><br>{buy(DEC,"Je le veux")}</div>
-<div class="card prod"><div class="vis"><img src="img/signes/balance.webp" alt="" loading="lazy"></div><span class="tag">NOUVEAU · ASCENDANT</span><h3>Ton ascendant – les 12 expliqués</h3><div class="prix">4,90 €</div><p>Ce que ton ascendant dit de toi (et de tes proches), avec tes dates clés 2027. 51 pages.</p><br>{buy(ASCG,"Je le veux")}</div>
-<div class="card prod" style="border-color:var(--or)"><div class="vis"><img src="img/signes/vierge.webp" alt="" loading="lazy"></div><span class="tag">SUR MESURE</span><h3>Ton portrait astral, écrit pour toi</h3><div class="prix">{PORTRAIT_PRIX}</div><p>Un texte unique et personnalisé : ton Soleil, ta Lune, ton ascendant, et tes dates clés sur 12 mois avec un conseil pour chacune.</p><br><a class="btn" href="portrait.html">Découvrir</a></div>
-<div class="card prod"><div class="vis contain"><img src="img/livre-zodiaque-menteurs.webp" alt="Couverture du roman Le Zodiaque des menteurs, Amelle Rozki" loading="lazy"></div><span class="tag">LIVRE · ROMAN</span><h3>Le Zodiaque des menteurs</h3><div class="prix" style="font-size:1.1rem">Tome 1 · Amelle Rozki</div><p>Douze appartements, douze signes, un seul menteur. Un polar cosy sous le soleil de la Côte d'Azur.</p><br><a class="btn line" href="{AMAZON}" rel="noopener">Voir sur Amazon</a></div>
-</div></div></section>
-<section class="band alt" id="lune"><div class="wrap"><div class="lune">
-<div class="moon" id="moon"><i></i></div>
-<div><span class="eyebrow" id="l-date">LUNE DU JOUR</span><h2 id="l-titre">Lune du jour</h2><p id="l-txt"></p><small class="n" id="l-next"></small></div>
-</div></div></section>
-<section class="band"><div class="wrap"><div class="center"><span class="eyebrow">GRATUIT</span><h2>À lire tout de suite</h2></div>
-<div class="grid3" style="margin-top:22px"><a class="card lienc" href="horoscope-semaine.html"><span class="tag">CHAQUE SEMAINE</span><h3>Horoscope de la semaine</h3><p>Les dates de la semaine et ton jour fort, pour les 12 signes.</p></a>
-<a class="card lienc" href="compatibilite/index.html"><span class="tag">78 DUOS</span><h3>Êtes-vous compatibles ?</h3><p>Amour, amitié, travail : ce qui vous rapproche et ce qui coince.</p></a>
-<a class="card lienc" href="calendrier-lunaire-2027.html"><span class="tag">PDF OFFERT</span><h3>Calendrier lunaire 2027</h3><p>Toutes les Nouvelles et Pleines Lunes, avec le signe et l'heure.</p></a></div></div></section>
-<section class="band" id="signes"><div class="wrap">
-<div class="center"><span class="eyebrow">LES 12 SIGNES</span><h2>Trouve ton signe</h2><p class="lead">Ce qui te rend unique, en amour comme au travail.</p></div>
-<div class="signes">{signes_grid}</div></div></section>
-<section class="band alt"><div class="wrap appel">
-<div><span class="eyebrow">OUTIL GRATUIT</span><h2 style="margin:0">Connais-tu ton ascendant ?</h2><p class="lead">Il dit comment les autres te voient. Calcul précis en 10 secondes.</p></div>
-<a class="btn" href="ascendant.html">Calculer mon ascendant</a></div></section>
-<section class="band center" id="lettre"><div class="wrap">
-<span class="eyebrow">LA LETTRE DU DIMANCHE</span><h2>Ta semaine, chaque dimanche</h2>
-<p class="lead">L'horoscope de la semaine pour ton signe, en mots simples. Et tout de suite, ton mini-guide « Ton 2027 en 8 dates ».</p>
-{mailform("Je m'inscris")}<small class="n">Gratuit · Zéro spam · Désinscription en un clic</small></div></section>
-<script>
-{{const DEF={{"date":"2026-12-09","phase":"Nouvelle Lune","illumination":0,"signe":"Sagittaire","ambiance":"besoin d'air et d'horizon : bouge !","prochaine_nouvelle":"7 janvier à 21h24","prochaine_pleine":"24 décembre à 2h28"}};
-function lune(L){{const d=new Date(L.date+"T12:00");document.getElementById("l-date").textContent="LUNE DU "+d.toLocaleDateString("fr-FR",{{weekday:"long",day:"numeric",month:"long"}}).toUpperCase();
-document.getElementById("l-titre").textContent=L.phase+" en "+L.signe;
-document.getElementById("l-txt").textContent="Aujourd'hui, la Lune est en "+L.signe+" : "+L.ambiance;
-document.getElementById("l-next").textContent="Prochaine Pleine Lune : "+L.prochaine_pleine+" · Prochaine Nouvelle Lune : "+L.prochaine_nouvelle;
-document.querySelector("#moon i").style.clipPath="inset(0 0 0 "+(100-L.illumination)+"%)";}}
-fetch("data/jour.json").then(r=>r.json()).then(lune).catch(()=>lune(DEF));}}
-</script>"""
+exec(open(os.path.join(os.path.dirname(__file__),"accueil.py")).read())
 open(f"{R}/index.html","w").write(page("Planète Astro – Horoscope et astrologie en mots simples","Horoscope de la semaine, Lune du jour, calcul d'ascendant gratuit et guides d'astrologie en PDF. Mini-guide 2027 offert.",INDEX))
 
 # ---------- Signes ----------

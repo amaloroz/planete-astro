@@ -35,7 +35,9 @@ INDEX = f"""
 <div class="couv fetes-couv"><img src="img/signes/capricorne.webp" alt=""><b>2027</b><i>HOROSCOPE · 12 SIGNES</i></div>
 </div></section>
 
-<section class="band"><div class="wrap actu">
+<section class="band"><div class="wrap"><div class="appel" style="margin-bottom:20px"><div><span class="eyebrow">LE JOURNAL</span><h2 style="margin:0">L'actualité du ciel</h2></div><a class="btn line sm" href="journal/index.html">Tous les articles →</a></div>
+<div class="grid3">{"".join(jcarte(a) for a in JOURNAL[:4])}</div></div></section>
+<section class="band" style="padding-top:0"><div class="wrap actu">
 <div class="card actu-sem"><span class="tag">ACTUALITÉ ASTRALE</span><h2>Le ciel de la semaine</h2>
 <p>{SEM['intro']}</p><ul class="l">{_dates}</ul><a class="btn line sm" href="horoscope-semaine.html">Toutes les dates de la semaine →</a></div>
 <div class="card actu-lune" id="lune"><span class="tag" id="l-date">LUNE DU JOUR</span>

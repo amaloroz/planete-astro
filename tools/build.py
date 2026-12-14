@@ -25,19 +25,19 @@ def page(titre, desc, corps, p=""):
 <link rel="icon" type="image/png" sizes="48x48" href="{p}img/favicon-48.png"><link rel="icon" type="image/png" sizes="192x192" href="{p}img/favicon-192.png"><link rel="apple-touch-icon" href="{p}img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{p}assets/style.css?v=3"></head><body>
+<link rel="stylesheet" href="{p}assets/style.css?v=4"></head><body>
 <div class="topbar"><div class="wrap"><span id="tb-date">✦ L'horoscope en mots simples</span><span id="tb-lune"></span><a href="{p}index.html#boutique">Nouveau : Guide 2027 ✦</a></div></div>
 <header><div class="wrap"><a class="logo" href="{p}index.html">✦ Planète Astro</a>
-<nav><a href="{p}horoscope-semaine.html">Horoscope</a><a href="{p}index.html#signes">Signes</a><a href="{p}compatibilite/index.html">Compatibilité</a><a href="{p}ascendant.html">Ascendant</a><a href="{p}chance.html">Chance 2027</a><a href="{p}portrait.html">Portrait</a><a href="{p}index.html#boutique">Boutique</a></nav><a class="btn sm" href="{p}index.html#boutique">Guide 2027</a></div></header>
+<nav><a href="{p}horoscope-semaine.html">Horoscope</a><a href="{p}journal/index.html">Journal</a><a href="{p}index.html#signes">Signes</a><a href="{p}compatibilite/index.html">Compatibilité</a><a href="{p}ascendant.html">Ascendant</a><a href="{p}chance.html">Chance 2027</a><a href="{p}portrait.html">Portrait</a><a href="{p}index.html#boutique">Boutique</a></nav><a class="btn sm" href="{p}index.html#boutique">Guide 2027</a></div></header>
 <main>{corps}</main>
 <footer><div class="wrap"><div class="pied">
 <div><b>✦ Planète Astro</b>L'astrologie en mots simples, pour mieux se comprendre au quotidien. Positions des planètes calculées avec la Swiss Ephemeris.</div>
 <div><b>Boutique</b><a href="{GUIDE}">Guide Horoscope 2027</a><a href="{JAN}">Horoscope Janvier 2027</a><a href="{PACK}">Pack 2027</a><a href="{DEC}">Horoscope Décembre 2026</a><a href="{p}portrait.html">Portrait astral écrit</a><a href="{ASCG}">Guide des 12 ascendants</a><a href="{AMAZON}" rel="noopener">Le Zodiaque des menteurs</a></div>
-<div><b>Gratuit</b><a href="{p}chance.html">Tes 5 jours de chance 2027</a><a href="{p}ascendant.html">Calcul d'ascendant</a><a href="{p}horoscope-semaine.html">Horoscope de la semaine</a><a href="{p}compatibilite/index.html">Compatibilités</a><a href="{p}calendrier-lunaire-2027.html">Calendrier lunaire 2027</a><a href="{p}index.html#lune">Lune du jour</a><a href="{p}index.html#lettre">Lettre du dimanche</a><a href="https://www.tiktok.com/@planete.astro" rel="noopener">TikTok @planete.astro</a></div>
+<div><b>Gratuit</b><a href="{p}chance.html">Tes 5 jours de chance 2027</a><a href="{p}ascendant.html">Calcul d'ascendant</a><a href="{p}horoscope-semaine.html">Horoscope de la semaine</a><a href="{p}compatibilite/index.html">Compatibilités</a><a href="{p}calendrier-lunaire-2027.html">Calendrier lunaire 2027</a><a href="{p}index.html#lune">Lune du jour</a><a href="{p}journal/index.html">Le Journal</a><a href="{p}index.html#lettre">Lettre du dimanche</a><a href="https://www.tiktok.com/@planete.astro" rel="noopener">TikTok @planete.astro</a></div>
 <div><b>Horoscope par signe</b><span class="pied-signes">{"".join(f'<a href="{p}horoscope-semaine.html#{slug(n)}">{g}&#xFE0E; {n}</a>' for n,g,*_ in S)}</span></div>
 <div><b>Contact</b>contact@planeteastro.eu<a href="{p}mentions-legales.html">Mentions légales</a><span style="display:block;margin-top:8px">Paiements sécurisés par Payhip (carte, PayPal).</span></div>
 </div><div class="copy">© 2026 Planète Astro · L'astrologie est un outil de réflexion, pas une prédiction garantie.</div></div></footer>
-<script src="https://payhip.com/payhip.js"></script><script src="{p}assets/site.js?v=3"></script></body></html>"""
+<script src="https://payhip.com/payhip.js"></script><script src="{p}assets/site.js?v=4"></script></body></html>"""
 
 def mailform(txt="Je reçois mon guide"):
     return f'<form class="mail" onsubmit="return inscrire(event)"><input type="email" required placeholder="Ton adresse e-mail" aria-label="Adresse e-mail"><button class="btn">{txt}</button></form>'
@@ -53,7 +53,8 @@ CONF = f"""<section class="band alt" style="padding-block:34px"><div class="wrap
 <div>{ICON['mail']}<p><b>Une vraie personne</b><span>Une question ? contact@planeteastro.eu</span></p></div>
 </div></section>"""
 
-# ---------- Accueil ----------
+# ---------- Journal + Accueil ----------
+exec(open(os.path.join(os.path.dirname(__file__),"journal.py")).read())
 exec(open(os.path.join(os.path.dirname(__file__),"accueil.py")).read())
 open(f"{R}/index.html","w").write(page("Planète Astro – Horoscope et astrologie en mots simples","Horoscope de la semaine, Lune du jour, calcul d'ascendant gratuit et guides d'astrologie en PDF. Mini-guide 2027 offert.",INDEX))
 
@@ -127,7 +128,7 @@ exec(open(os.path.join(os.path.dirname(__file__),"extras.py")).read())
 
 # ---------- SEO ----------
 import datetime
-urls=["","ascendant.html","portrait.html","mentions-legales.html"]+[f"signes/{slug(n)}.html" for n,*_ in S]+[u.replace("/index.html","/") for u in EXTRA_URLS]
+urls=["","ascendant.html","portrait.html","mentions-legales.html"]+[f"signes/{slug(n)}.html" for n,*_ in S]+[u.replace("/index.html","/") for u in EXTRA_URLS]+JOURNAL_URLS
 today=datetime.date.today().isoformat()
 open(f"{R}/sitemap.xml","w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+"".join(f"<url><loc>https://planeteastro.eu/{u}</loc><lastmod>{today}</lastmod></url>\n" for u in urls)+"</urlset>\n")
 open(f"{R}/robots.txt","w").write("User-agent: *\nAllow: /\nSitemap: https://planeteastro.eu/sitemap.xml\n")

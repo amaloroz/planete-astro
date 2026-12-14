@@ -169,3 +169,28 @@ nav a:hover{background:#d4af3722}
 #boutique .grid3{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}#boutique .prod .vis{height:190px}
 nav a{flex:none}
 @media(max-width:600px){.sgs{grid-template-columns:1fr 1fr;gap:10px}.sg{flex-direction:column;align-items:center;text-align:center;padding:10px}.sg-img,.sg-img img{width:100%}.sg-img img{height:auto;aspect-ratio:272/330}.sg-txt p{display:none}.sg-fort{font-size:.72rem}}
+
+/* Journal */
+.j-carte{padding:0;overflow:hidden;display:flex;flex-direction:column}.j-carte>*:not(.j-vis){margin-inline:20px}.j-carte .sg-lire{margin-bottom:18px}
+.j-vis{height:170px;overflow:hidden;margin-bottom:14px}.j-vis img{width:100%;height:100%;object-fit:cover;object-position:center 35%}
+.j-carte h3{font-size:1.05rem}.j-carte p{color:var(--mut);font-size:.9rem;flex:1}
+.j-art .wrap{max-width:780px}.j-art h1{font-size:clamp(1.7rem,5vw,2.6rem)}.j-chapo{margin:14px 0 22px;font-size:1.15rem;color:#dfe3f0}
+.j-une{width:100%;max-height:360px;object-fit:cover;object-position:center 30%;border-radius:16px;border:1px solid var(--or);margin-bottom:26px}
+.j-art h2{margin-top:34px}.j-art>.wrap>p{margin-top:14px}
+.j-signe{border-left:3px solid var(--or);background:var(--marine2);border-radius:0 12px 12px 0;padding:14px 18px;margin-top:12px}
+.j-signe a{font-family:Cinzel,serif;color:var(--or);text-decoration:none;font-size:1.1rem;font-weight:600}.j-signe a span{margin-right:8px}.j-signe p{margin-top:4px}
+/* Guide astro (bulle) */
+#ga-btn{position:fixed;right:18px;bottom:18px;z-index:50;width:62px;height:62px;border-radius:50%;border:2px solid var(--or2);background:radial-gradient(circle at 35% 30%,#f1d98a,#c99d22);color:#1a1405;font-size:1.7rem;cursor:pointer;box-shadow:0 6px 24px #000a,0 0 0 6px #d4af3726;animation:ga 3s infinite}
+@keyframes ga{50%{box-shadow:0 6px 24px #000a,0 0 0 12px #d4af3710}}
+#ga-btn b{position:absolute;top:-6px;right:-4px;background:#c0392b;color:#fff;font:700 .7rem Lora,serif;border-radius:999px;padding:2px 6px}
+#ga{position:fixed;right:18px;bottom:92px;z-index:51;width:min(360px,calc(100vw - 24px));max-height:min(560px,calc(100vh - 120px));display:none;flex-direction:column;background:var(--nuit);border:1px solid var(--or);border-radius:18px;box-shadow:0 20px 60px #000c;overflow:hidden}
+#ga.on{display:flex}
+#ga header{position:static;display:flex;align-items:center;gap:10px;padding:12px 14px;background:linear-gradient(90deg,#16255a,#0b1633);border-bottom:1px solid var(--ligne)}
+#ga header i{font-style:normal;width:36px;height:36px;border-radius:50%;background:var(--or);color:var(--nuit);display:flex;align-items:center;justify-content:center}
+#ga header b{font-family:Cinzel,serif;color:var(--or);display:block;font-size:.95rem}#ga header small{color:var(--mut);font-size:.72rem}
+#ga header button{margin-left:auto;background:none;border:0;color:var(--mut);font-size:1.3rem;cursor:pointer}
+#ga-fil{padding:14px;overflow-y:auto;flex:1;display:flex;flex-direction:column;gap:10px}
+.ga-m{background:var(--marine2);border:1px solid var(--ligne);border-radius:14px 14px 14px 4px;padding:10px 13px;font-size:.92rem;line-height:1.5;max-width:92%}
+.ga-m.moi{align-self:flex-end;background:#d4af3722;border-color:var(--or);border-radius:14px 14px 4px 14px}
+.ga-m a.btn{min-height:38px;padding:7px 14px;font-size:.8rem;margin-top:8px}
+.ga-ch{display:flex;flex-wrap:wrap;gap:6px}.ga-ch button{background:transparent;border:1px solid var(--or);color:var(--or2);border-radius:999px;padding:6px 11px;font:.85rem Lora,serif;cursor:pointer}.ga-ch button:hover{background:var(--or);color:var(--nuit)}

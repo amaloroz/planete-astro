@@ -25,7 +25,7 @@ function compat(f){var o=["belier","taureau","gemeaux","cancer","lion","vierge",
 /* Barre du jour (toutes les pages) */
 (function(){var d=document.getElementById("tb-date");if(!d)return;
 d.textContent="✦ "+new Date().toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
-fetch("/data/jour.json").then(function(r){return r.json()}).then(function(L){document.getElementById("tb-lune").textContent="☾ "+L.phase+" en "+L.signe}).catch(function(){});})();
+fetch("/data/jour.json").then(function(r){return r.json()}).then(function(L){var n=new Date(),k=n.getFullYear()+"-"+("0"+(n.getMonth()+1)).slice(-2)+"-"+("0"+n.getDate()).slice(-2);L=(L.jours&&L.jours[k])||L;document.getElementById("tb-lune").textContent="☾ "+L.phase+" en "+L.signe}).catch(function(){});})();
 /* Guide astro : bulle de réponses automatiques (pas une IA, pas une personne). Ajouté le 14/12/2026. */
 (function(){
 var SG=[["Bélier","belier","♈"],["Taureau","taureau","♉"],["Gémeaux","gemeaux","♊"],["Cancer","cancer","♋"],["Lion","lion","♌"],["Vierge","vierge","♍"],["Balance","balance","♎"],["Scorpion","scorpion","♏"],["Sagittaire","sagittaire","♐"],["Capricorne","capricorne","♑"],["Verseau","verseau","♒"],["Poissons","poissons","♓"]];

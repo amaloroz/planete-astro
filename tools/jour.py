@@ -1,5 +1,5 @@
 """Génère data/jour.json : Lune du jour (calculée Swiss Ephemeris). Usage : python3 jour.py [AAAA-MM-JJ]"""
-import json, sys, datetime as dt, swisseph as swe
+import json, math, sys, datetime as dt, swisseph as swe
 from zoneinfo import ZoneInfo
 
 PARIS = ZoneInfo("Europe/Paris")
@@ -30,13 +30,15 @@ def next_phase(j,target):
     y,mo,d,h=swe.revjul(hi); t=dt.datetime(y,mo,d,tzinfo=dt.timezone.utc)+dt.timedelta(hours=h)
     return t.astimezone(PARIS)
 
-d=dt.date.fromisoformat(sys.argv[1]) if len(sys.argv)>1 else dt.datetime.now(PARIS).date()
-t=dt.datetime(d.year,d.month,d.day,7,0,tzinfo=PARIS); j=jd(t)
-e=elong(j); signe=SIGNES[int(lon(j,swe.MOON)//30)]
-phase=("Nouvelle Lune" if e<12 or e>348 else "Lune croissante" if e<168 else "Pleine Lune" if e<192 else "Lune décroissante")
 MOIS=["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"]
 fmt=lambda x:f"{x.day} {MOIS[x.month-1]} à {x.hour}h{x.minute:02d}"
-out={"date":d.isoformat(),"phase":phase,"illumination":round((1-__import__('math').cos(__import__('math').radians(e)))/2*100),
+def jour(d):
+    j=jd(dt.datetime(d.year,d.month,d.day,7,0,tzinfo=PARIS)); e=elong(j); signe=SIGNES[int(lon(j,swe.MOON)//30)]
+    phase=("Nouvelle Lune" if e<12 or e>348 else "Lune croissante" if e<168 else "Pleine Lune" if e<192 else "Lune décroissante")
+    return {"date":d.isoformat(),"phase":phase,"illumination":round((1-math.cos(math.radians(e)))/2*100),
      "signe":signe,"ambiance":AMBIANCE[signe],
      "prochaine_nouvelle":fmt(next_phase(j,0)),"prochaine_pleine":fmt(next_phase(j,180))}
-json.dump(out,open(__file__.rsplit('/',2)[0]+"/data/jour.json","w"),ensure_ascii=False,indent=1); print(out)
+d=dt.date.fromisoformat(sys.argv[1]) if len(sys.argv)>1 else dt.datetime.now(PARIS).date()
+# 60 jours d'avance : le site choisit la date du jour, même si GitHub Actions est en retard ou en panne.
+out={**jour(d),"jours":{(d+dt.timedelta(days=k)).isoformat():jour(d+dt.timedelta(days=k)) for k in range(-1,60)}}
+json.dump(out,open(__file__.rsplit('/',2)[0]+"/data/jour.json","w"),ensure_ascii=False,indent=1); print(jour(d))

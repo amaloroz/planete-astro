@@ -70,7 +70,7 @@ INDEX = f"""
 </div></section>
 <script>
 {{const DEF={{"date":"2026-12-14","phase":"Lune croissante","illumination":22,"signe":"Verseau","ambiance":"idées neuves : sors de l'habitude.","prochaine_nouvelle":"7 janvier à 21h24","prochaine_pleine":"24 décembre à 2h28"}};
-function lune(L){{const d=new Date(L.date+"T12:00");document.getElementById("l-date").textContent="LUNE DU "+d.toLocaleDateString("fr-FR",{{weekday:"long",day:"numeric",month:"long"}}).toUpperCase();
+function lune(L){{var n=new Date(),k=n.getFullYear()+"-"+("0"+(n.getMonth()+1)).slice(-2)+"-"+("0"+n.getDate()).slice(-2);L=(L.jours&&L.jours[k])||L;const d=new Date(L.date+"T12:00");document.getElementById("l-date").textContent="LUNE DU "+d.toLocaleDateString("fr-FR",{{weekday:"long",day:"numeric",month:"long"}}).toUpperCase();
 document.getElementById("l-titre").textContent=L.phase+" en "+L.signe;
 document.getElementById("l-txt").textContent="Aujourd'hui, la Lune est en "+L.signe+" : "+L.ambiance;
 document.getElementById("l-next").textContent="Pleine Lune : "+L.prochaine_pleine+" · Nouvelle Lune : "+L.prochaine_nouvelle;

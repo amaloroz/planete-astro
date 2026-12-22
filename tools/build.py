@@ -37,7 +37,7 @@ def page(titre, desc, corps, p=""):
 <div><b>Horoscope par signe</b><span class="pied-signes">{"".join(f'<a href="{p}horoscope-semaine.html#{slug(n)}">{g}&#xFE0E; {n}</a>' for n,g,*_ in S)}</span></div>
 <div><b>Contact</b>contact@planeteastro.eu<a href="{p}mentions-legales.html">Mentions légales</a><span style="display:block;margin-top:8px">Paiements sécurisés par Payhip (carte, PayPal).</span></div>
 </div><div class="copy">© 2026 Planète Astro · L'astrologie est un outil de réflexion, pas une prédiction garantie.</div></div></footer>
-<script src="https://payhip.com/payhip.js"></script><script src="{p}assets/site.js?v=4"></script></body></html>"""
+<script src="https://payhip.com/payhip.js"></script><script src="{p}assets/site.js?v=5"></script></body></html>"""
 
 def mailform(txt="Je reçois mon guide"):
     return f'<form class="mail" onsubmit="return inscrire(event)"><input type="email" required placeholder="Ton adresse e-mail" aria-label="Adresse e-mail"><button class="btn">{txt}</button></form>'

@@ -1,25 +1,81 @@
 {
- "du": "14 décembre", "au": "20 décembre 2026",
- "intro": "Une semaine plus douce avant les fêtes. Vénus en Scorpion rend l'amour intense (et un peu jaloux), Mars en Vierge pousse à ranger et finir ce qui traîne. Mercure en Sagittaire délie les langues : on dit ce qu'on pense.",
+ "du": "21 décembre",
+ "au": "27 décembre 2026",
+ "intro": "La semaine de Noël s'ouvre avec le Soleil en Capricorne : on revient à l'essentiel, la famille, les vraies valeurs. La Pleine Lune en Cancer éclaire la nuit du 23 au 24 : les cœurs sont à fleur de peau, les souvenirs remontent. Sois doux avec les autres, et avec toi.",
  "dates": [
-  ["Lun 14", "Lune en Verseau : envie de voir ses amis, d'idées neuves."],
-  ["Mar 15 → jeu 17", "Lune en Poissons : intuition forte, besoin de calme et de cocon."],
-  ["Jeu 17 à 6h42", "Premier quartier de Lune en Poissons : le bon moment pour trancher une hésitation."],
-  ["Ven 18 → sam 19", "Lune en Bélier : regain d'énergie, envie de bouger et de décider vite."],
-  ["Dim 20", "Lune en Taureau : repos, bon repas, plaisirs simples."]
+  [
+   "Lun 21 à 21h50",
+   "Le Soleil entre en Capricorne : c'est le début de l'hiver, on fait le point sur ce qui compte."
+  ],
+  [
+   "Mar 22 → mer 23",
+   "Lune en Gémeaux : on s'appelle, on s'écrit, on règle les derniers préparatifs."
+  ],
+  [
+   "Jeu 24 à 2h28",
+   "Pleine Lune en Cancer : émotions fortes, besoin de tendresse et de famille."
+  ],
+  [
+   "Jeu 24 → ven 25",
+   "Lune en Cancer : un Noël de cœur, idéal pour se retrouver ou se réconcilier."
+  ],
+  [
+   "Ven 25 à 19h22",
+   "Mercure entre en Capricorne : les mots deviennent plus sérieux, on parle de l'avenir."
+  ],
+  [
+   "Sam 26 → dim 27",
+   "Lune en Lion : envie de rire, de sortir et de se faire plaisir."
+  ]
  ],
  "signes": {
-  "Bélier": ["Tu ranges, tu finis, tu coches ta liste : Mars en Vierge te rend efficace. En amour, une discussion franche remet les choses à plat.", "vendredi 18"],
-  "Taureau": ["Vénus en face de ton signe rend une relation très intense : jalousie ou passion, à toi de choisir. Garde dimanche pour toi.", "dimanche 20"],
-  "Gémeaux": ["Mercure en face de toi : quelqu'un te dit ses quatre vérités. Écoute avant de répondre, ça t'évitera une dispute.", "lundi 14"],
-  "Cancer": ["Semaine douce pour le cœur : la Lune en Poissons t'apaise. Une confidence ou un message attendu arrive en milieu de semaine.", "mercredi 16"],
-  "Lion": ["Tu as envie de briller avant les fêtes, mais ta famille te réclame. Fin de semaine pleine d'énergie pour tes projets.", "vendredi 18"],
-  "Vierge": ["Mars dans ton signe : tu abats un travail énorme. Ne t'épuise pas à tout faire seul(e), délègue au moins une tâche.", "dimanche 20"],
-  "Balance": ["Côté argent, une dépense de fête se discute. Lundi, une sortie entre amis te fait un bien fou.", "lundi 14"],
-  "Scorpion": ["Vénus chez toi : tu es magnétique, on te remarque. Une déclaration ou un rapprochement est possible.", "mercredi 16"],
-  "Sagittaire": ["C'est ta saison : tu as la parole facile et on t'écoute. Parfait pour proposer une idée ou un voyage.", "vendredi 18"],
-  "Capricorne": ["Semaine de préparation avant ton anniversaire : tu fais le tri, dans tes affaires comme dans ta tête.", "dimanche 20"],
-  "Verseau": ["Lundi la Lune est chez toi : tu as la cote auprès de tes amis. Un projet de groupe prend forme.", "lundi 14"],
-  "Poissons": ["La Lune passe chez toi en milieu de semaine : ton intuition voit juste. Jeudi matin, prends la décision qui t'attendait.", "jeudi 17"]
+  "Bélier": [
+   "La Pleine Lune éclaire ta famille : un geste simple peut effacer une vieille tension. Après Noël, tu retrouves ton énergie et l'envie de t'amuser.",
+   "samedi 26"
+  ],
+  "Taureau": [
+   "Un mot tendre ou un appel inattendu te touche beaucoup. En amour, on te montre qu'on tient à toi : laisse-toi gâter, sans compter.",
+   "jeudi 24"
+  ],
+  "Gémeaux": [
+   "Mardi et mercredi, tu es partout à la fois. Surveille tes dépenses de dernière minute et garde un vrai moment calme rien que pour toi.",
+   "mercredi 23"
+  ],
+  "Cancer": [
+   "La Pleine Lune est dans ton signe : tu ressens tout plus fort. Dis ce que tu as sur le cœur, on t'écoute vraiment.",
+   "jeudi 24"
+  ],
+  "Lion": [
+   "Commence la semaine en douceur, tu as besoin de repos. Dès samedi, la Lune passe chez toi : tu rayonnes et on te réclame.",
+   "samedi 26"
+  ],
+  "Vierge": [
+   "Tu veux que tout soit parfait pour tout le monde. Accepte qu'on t'aide : une amitié te fait chaud au cœur autour de Noël.",
+   "vendredi 25"
+  ],
+  "Balance": [
+   "On remarque enfin tes efforts, au travail ou à la maison. Mercredi, une conversation légère t'aide à trouver le bon mot pour apaiser quelqu'un.",
+   "mercredi 23"
+  ],
+  "Scorpion": [
+   "Vénus est toujours chez toi : ton charme opère sans effort. La Pleine Lune t'invite à pardonner, ou à revoir quelqu'un qui te manque.",
+   "vendredi 25"
+  ],
+  "Sagittaire": [
+   "Une confidence te rapproche d'un proche. Mercredi soir, une bonne nouvelle ou une belle idée te redonne le sourire. Le week-end sera joyeux.",
+   "dimanche 27"
+  ],
+  "Capricorne": [
+   "Ta saison commence lundi soir ! La Pleine Lune met ton couple ou une relation proche face à ses émotions : écoute avant de vouloir tout organiser.",
+   "vendredi 25"
+  ],
+  "Verseau": [
+   "Tu cours partout et la fatigue te rend un peu distant. Allège ton programme, et préviens ceux que tu aimes si tu as besoin d'air.",
+   "mardi 22"
+  ],
+  "Poissons": [
+   "La Pleine Lune réveille ton côté romantique et joueur. Un moment avec un enfant, un amour ou un proche te laisse un souvenir précieux.",
+   "jeudi 24"
+  ]
  }
 }

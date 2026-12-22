@@ -1,9 +1,560 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "phase": "Lune croissante",
- "illumination": 89,
- "signe": "Taureau",
- "ambiance": "besoin de calme et de confort : prends ton temps.",
+ "illumination": 95,
+ "signe": "Gémeaux",
+ "ambiance": "journée bavarde : appelle, écris, échange.",
  "prochaine_nouvelle": "7 janvier à 21h24",
- "prochaine_pleine": "24 décembre à 2h28"
+ "prochaine_pleine": "24 décembre à 2h28",
+ "jours": {
+  "2026-12-21": {
+   "date": "2026-12-21",
+   "phase": "Lune croissante",
+   "illumination": 89,
+   "signe": "Taureau",
+   "ambiance": "besoin de calme et de confort : prends ton temps.",
+   "prochaine_nouvelle": "7 janvier à 21h24",
+   "prochaine_pleine": "24 décembre à 2h28"
+  },
+  "2026-12-22": {
+   "date": "2026-12-22",
+   "phase": "Lune croissante",
+   "illumination": 95,
+   "signe": "Gémeaux",
+   "ambiance": "journée bavarde : appelle, écris, échange.",
+   "prochaine_nouvelle": "7 janvier à 21h24",
+   "prochaine_pleine": "24 décembre à 2h28"
+  },
+  "2026-12-23": {
+   "date": "2026-12-23",
+   "phase": "Pleine Lune",
+   "illumination": 99,
+   "signe": "Gémeaux",
+   "ambiance": "journée bavarde : appelle, écris, échange.",
+   "prochaine_nouvelle": "7 janvier à 21h24",
+   "prochaine_pleine": "24 décembre à 2h28"
+  },
+  "2026-12-24": {
+   "date": "2026-12-24",
+   "phase": "Pleine Lune",
+   "illumination": 100,
+   "signe": "Cancer",
+   "ambiance": "le cœur est sensible : protège ton cocon.",
+   "prochaine_nouvelle": "7 janvier à 21h24",
+   "prochaine_pleine": "22 janvier à 13h17"
+  },
+  "2026-12-25": {
+   "date": "2026-12-25",
+   "phase": "Lune décroissante",
+   "illumination": 98,
+   "signe": "Cancer",
+   "ambiance": "le cœur est sensible : protège ton cocon.",
+   "prochaine_nouvelle": "7 janvier à 21h24",
+   "prochaine_pleine": "22 janvier à 13h17"
+  },
+  "2026-12-26": {
+   "date": "2026-12-26",
+   "phase": "Lune décroissante",
+   "illumination": 93,
+   "signe": "Lion",
+   "ambiance": "envie de briller : ose te montrer.",
+   "prochaine_nouvelle": "7 janvier à 21h24",
+   "prochaine_pleine": "22 janvier à 13h17"
+  },
+  "2026-12-27": {
+   "date": "2026-12-27",
+   "phase": "Lune décroissante",
+   "illumination": 85,
+   "signe": "Lion",
+   "ambiance": "envie de briller : ose te montrer.",
+   "prochaine_nouvelle": "7 janvier à 21h24",
+   "prochaine_pleine": "22 janvier à 13h17"
+  },
+  "2026-12-28": {
+   "date": "2026-12-28",
+   "phase": "Lune décroissante",
+   "illumination": 76,
+   "signe": "Vierge",
+   "ambiance": "parfait pour ranger et régler les détails.",
+   "prochaine_nouvelle": "7 janvier à 21h24",
+   "prochaine_pleine": "22 janvier à 13h17"
+  },
+  "2026-12-29": {
+   "date": "2026-12-29",
+   "phase": "Lune décroissante",
+   "illumination": 66,
+   "signe": "Vierge",
+   "ambiance": "parfait pour ranger et régler les détails.",
+   "prochaine_nouvelle": "7 janvier à 21h24",
+   "prochaine_pleine": "22 janvier à 13h17"
+  },
+  "2026-12-30": {
+   "date": "2026-12-30",
+   "phase": "Lune décroissante",
+   "illumination": 56,
+   "signe": "Balance",
+   "ambiance": "cherche l'harmonie : apaise les tensions.",
+   "prochaine_nouvelle": "7 janvier à 21h24",
+   "prochaine_pleine": "22 janvier à 13h17"
+  },
+  "2026-12-31": {
+   "date": "2026-12-31",
+   "phase": "Lune décroissante",
+   "illumination": 45,
+   "signe": "Balance",
+   "ambiance": "cherche l'harmonie : apaise les tensions.",
+   "prochaine_nouvelle": "7 janvier à 21h24",
+   "prochaine_pleine": "22 janvier à 13h17"
+  },
+  "2027-01-01": {
+   "date": "2027-01-01",
+   "phase": "Lune décroissante",
+   "illumination": 35,
+   "signe": "Balance",
+   "ambiance": "cherche l'harmonie : apaise les tensions.",
+   "prochaine_nouvelle": "7 janvier à 21h24",
+   "prochaine_pleine": "22 janvier à 13h17"
+  },
+  "2027-01-02": {
+   "date": "2027-01-02",
+   "phase": "Lune décroissante",
+   "illumination": 26,
+   "signe": "Scorpion",
+   "ambiance": "émotions fortes : dis ce que tu ressens vraiment.",
+   "prochaine_nouvelle": "7 janvier à 21h24",
+   "prochaine_pleine": "22 janvier à 13h17"
+  },
+  "2027-01-03": {
+   "date": "2027-01-03",
+   "phase": "Lune décroissante",
+   "illumination": 18,
+   "signe": "Scorpion",
+   "ambiance": "émotions fortes : dis ce que tu ressens vraiment.",
+   "prochaine_nouvelle": "7 janvier à 21h24",
+   "prochaine_pleine": "22 janvier à 13h17"
+  },
+  "2027-01-04": {
+   "date": "2027-01-04",
+   "phase": "Lune décroissante",
+   "illumination": 11,
+   "signe": "Sagittaire",
+   "ambiance": "besoin d'air et d'horizon : bouge !",
+   "prochaine_nouvelle": "7 janvier à 21h24",
+   "prochaine_pleine": "22 janvier à 13h17"
+  },
+  "2027-01-05": {
+   "date": "2027-01-05",
+   "phase": "Lune décroissante",
+   "illumination": 6,
+   "signe": "Sagittaire",
+   "ambiance": "besoin d'air et d'horizon : bouge !",
+   "prochaine_nouvelle": "7 janvier à 21h24",
+   "prochaine_pleine": "22 janvier à 13h17"
+  },
+  "2027-01-06": {
+   "date": "2027-01-06",
+   "phase": "Lune décroissante",
+   "illumination": 2,
+   "signe": "Sagittaire",
+   "ambiance": "besoin d'air et d'horizon : bouge !",
+   "prochaine_nouvelle": "7 janvier à 21h24",
+   "prochaine_pleine": "22 janvier à 13h17"
+  },
+  "2027-01-07": {
+   "date": "2027-01-07",
+   "phase": "Nouvelle Lune",
+   "illumination": 0,
+   "signe": "Capricorne",
+   "ambiance": "journée sérieuse : avance pas à pas.",
+   "prochaine_nouvelle": "7 janvier à 21h24",
+   "prochaine_pleine": "22 janvier à 13h17"
+  },
+  "2027-01-08": {
+   "date": "2027-01-08",
+   "phase": "Nouvelle Lune",
+   "illumination": 0,
+   "signe": "Capricorne",
+   "ambiance": "journée sérieuse : avance pas à pas.",
+   "prochaine_nouvelle": "6 février à 16h56",
+   "prochaine_pleine": "22 janvier à 13h17"
+  },
+  "2027-01-09": {
+   "date": "2027-01-09",
+   "phase": "Lune croissante",
+   "illumination": 2,
+   "signe": "Verseau",
+   "ambiance": "idées neuves : sors de l'habitude.",
+   "prochaine_nouvelle": "6 février à 16h56",
+   "prochaine_pleine": "22 janvier à 13h17"
+  },
+  "2027-01-10": {
+   "date": "2027-01-10",
+   "phase": "Lune croissante",
+   "illumination": 5,
+   "signe": "Verseau",
+   "ambiance": "idées neuves : sors de l'habitude.",
+   "prochaine_nouvelle": "6 février à 16h56",
+   "prochaine_pleine": "22 janvier à 13h17"
+  },
+  "2027-01-11": {
+   "date": "2027-01-11",
+   "phase": "Lune croissante",
+   "illumination": 10,
+   "signe": "Verseau",
+   "ambiance": "idées neuves : sors de l'habitude.",
+   "prochaine_nouvelle": "6 février à 16h56",
+   "prochaine_pleine": "22 janvier à 13h17"
+  },
+  "2027-01-12": {
+   "date": "2027-01-12",
+   "phase": "Lune croissante",
+   "illumination": 17,
+   "signe": "Poissons",
+   "ambiance": "rêveur et doux : écoute ton intuition.",
+   "prochaine_nouvelle": "6 février à 16h56",
+   "prochaine_pleine": "22 janvier à 13h17"
+  },
+  "2027-01-13": {
+   "date": "2027-01-13",
+   "phase": "Lune croissante",
+   "illumination": 24,
+   "signe": "Poissons",
+   "ambiance": "rêveur et doux : écoute ton intuition.",
+   "prochaine_nouvelle": "6 février à 16h56",
+   "prochaine_pleine": "22 janvier à 13h17"
+  },
+  "2027-01-14": {
+   "date": "2027-01-14",
+   "phase": "Lune croissante",
+   "illumination": 34,
+   "signe": "Bélier",
+   "ambiance": "envie d'agir vite : lance ce que tu repousses.",
+   "prochaine_nouvelle": "6 février à 16h56",
+   "prochaine_pleine": "22 janvier à 13h17"
+  },
+  "2027-01-15": {
+   "date": "2027-01-15",
+   "phase": "Lune croissante",
+   "illumination": 44,
+   "signe": "Bélier",
+   "ambiance": "envie d'agir vite : lance ce que tu repousses.",
+   "prochaine_nouvelle": "6 février à 16h56",
+   "prochaine_pleine": "22 janvier à 13h17"
+  },
+  "2027-01-16": {
+   "date": "2027-01-16",
+   "phase": "Lune croissante",
+   "illumination": 54,
+   "signe": "Taureau",
+   "ambiance": "besoin de calme et de confort : prends ton temps.",
+   "prochaine_nouvelle": "6 février à 16h56",
+   "prochaine_pleine": "22 janvier à 13h17"
+  },
+  "2027-01-17": {
+   "date": "2027-01-17",
+   "phase": "Lune croissante",
+   "illumination": 65,
+   "signe": "Taureau",
+   "ambiance": "besoin de calme et de confort : prends ton temps.",
+   "prochaine_nouvelle": "6 février à 16h56",
+   "prochaine_pleine": "22 janvier à 13h17"
+  },
+  "2027-01-18": {
+   "date": "2027-01-18",
+   "phase": "Lune croissante",
+   "illumination": 75,
+   "signe": "Taureau",
+   "ambiance": "besoin de calme et de confort : prends ton temps.",
+   "prochaine_nouvelle": "6 février à 16h56",
+   "prochaine_pleine": "22 janvier à 13h17"
+  },
+  "2027-01-19": {
+   "date": "2027-01-19",
+   "phase": "Lune croissante",
+   "illumination": 85,
+   "signe": "Gémeaux",
+   "ambiance": "journée bavarde : appelle, écris, échange.",
+   "prochaine_nouvelle": "6 février à 16h56",
+   "prochaine_pleine": "22 janvier à 13h17"
+  },
+  "2027-01-20": {
+   "date": "2027-01-20",
+   "phase": "Lune croissante",
+   "illumination": 92,
+   "signe": "Gémeaux",
+   "ambiance": "journée bavarde : appelle, écris, échange.",
+   "prochaine_nouvelle": "6 février à 16h56",
+   "prochaine_pleine": "22 janvier à 13h17"
+  },
+  "2027-01-21": {
+   "date": "2027-01-21",
+   "phase": "Lune croissante",
+   "illumination": 98,
+   "signe": "Cancer",
+   "ambiance": "le cœur est sensible : protège ton cocon.",
+   "prochaine_nouvelle": "6 février à 16h56",
+   "prochaine_pleine": "22 janvier à 13h17"
+  },
+  "2027-01-22": {
+   "date": "2027-01-22",
+   "phase": "Pleine Lune",
+   "illumination": 100,
+   "signe": "Cancer",
+   "ambiance": "le cœur est sensible : protège ton cocon.",
+   "prochaine_nouvelle": "6 février à 16h56",
+   "prochaine_pleine": "22 janvier à 13h17"
+  },
+  "2027-01-23": {
+   "date": "2027-01-23",
+   "phase": "Pleine Lune",
+   "illumination": 99,
+   "signe": "Lion",
+   "ambiance": "envie de briller : ose te montrer.",
+   "prochaine_nouvelle": "6 février à 16h56",
+   "prochaine_pleine": "21 février à 0h23"
+  },
+  "2027-01-24": {
+   "date": "2027-01-24",
+   "phase": "Lune décroissante",
+   "illumination": 96,
+   "signe": "Lion",
+   "ambiance": "envie de briller : ose te montrer.",
+   "prochaine_nouvelle": "6 février à 16h56",
+   "prochaine_pleine": "21 février à 0h23"
+  },
+  "2027-01-25": {
+   "date": "2027-01-25",
+   "phase": "Lune décroissante",
+   "illumination": 89,
+   "signe": "Vierge",
+   "ambiance": "parfait pour ranger et régler les détails.",
+   "prochaine_nouvelle": "6 février à 16h56",
+   "prochaine_pleine": "21 février à 0h23"
+  },
+  "2027-01-26": {
+   "date": "2027-01-26",
+   "phase": "Lune décroissante",
+   "illumination": 81,
+   "signe": "Vierge",
+   "ambiance": "parfait pour ranger et régler les détails.",
+   "prochaine_nouvelle": "6 février à 16h56",
+   "prochaine_pleine": "21 février à 0h23"
+  },
+  "2027-01-27": {
+   "date": "2027-01-27",
+   "phase": "Lune décroissante",
+   "illumination": 72,
+   "signe": "Balance",
+   "ambiance": "cherche l'harmonie : apaise les tensions.",
+   "prochaine_nouvelle": "6 février à 16h56",
+   "prochaine_pleine": "21 février à 0h23"
+  },
+  "2027-01-28": {
+   "date": "2027-01-28",
+   "phase": "Lune décroissante",
+   "illumination": 62,
+   "signe": "Balance",
+   "ambiance": "cherche l'harmonie : apaise les tensions.",
+   "prochaine_nouvelle": "6 février à 16h56",
+   "prochaine_pleine": "21 février à 0h23"
+  },
+  "2027-01-29": {
+   "date": "2027-01-29",
+   "phase": "Lune décroissante",
+   "illumination": 52,
+   "signe": "Scorpion",
+   "ambiance": "émotions fortes : dis ce que tu ressens vraiment.",
+   "prochaine_nouvelle": "6 février à 16h56",
+   "prochaine_pleine": "21 février à 0h23"
+  },
+  "2027-01-30": {
+   "date": "2027-01-30",
+   "phase": "Lune décroissante",
+   "illumination": 42,
+   "signe": "Scorpion",
+   "ambiance": "émotions fortes : dis ce que tu ressens vraiment.",
+   "prochaine_nouvelle": "6 février à 16h56",
+   "prochaine_pleine": "21 février à 0h23"
+  },
+  "2027-01-31": {
+   "date": "2027-01-31",
+   "phase": "Lune décroissante",
+   "illumination": 33,
+   "signe": "Sagittaire",
+   "ambiance": "besoin d'air et d'horizon : bouge !",
+   "prochaine_nouvelle": "6 février à 16h56",
+   "prochaine_pleine": "21 février à 0h23"
+  },
+  "2027-02-01": {
+   "date": "2027-02-01",
+   "phase": "Lune décroissante",
+   "illumination": 24,
+   "signe": "Sagittaire",
+   "ambiance": "besoin d'air et d'horizon : bouge !",
+   "prochaine_nouvelle": "6 février à 16h56",
+   "prochaine_pleine": "21 février à 0h23"
+  },
+  "2027-02-02": {
+   "date": "2027-02-02",
+   "phase": "Lune décroissante",
+   "illumination": 16,
+   "signe": "Sagittaire",
+   "ambiance": "besoin d'air et d'horizon : bouge !",
+   "prochaine_nouvelle": "6 février à 16h56",
+   "prochaine_pleine": "21 février à 0h23"
+  },
+  "2027-02-03": {
+   "date": "2027-02-03",
+   "phase": "Lune décroissante",
+   "illumination": 10,
+   "signe": "Capricorne",
+   "ambiance": "journée sérieuse : avance pas à pas.",
+   "prochaine_nouvelle": "6 février à 16h56",
+   "prochaine_pleine": "21 février à 0h23"
+  },
+  "2027-02-04": {
+   "date": "2027-02-04",
+   "phase": "Lune décroissante",
+   "illumination": 5,
+   "signe": "Capricorne",
+   "ambiance": "journée sérieuse : avance pas à pas.",
+   "prochaine_nouvelle": "6 février à 16h56",
+   "prochaine_pleine": "21 février à 0h23"
+  },
+  "2027-02-05": {
+   "date": "2027-02-05",
+   "phase": "Lune décroissante",
+   "illumination": 2,
+   "signe": "Verseau",
+   "ambiance": "idées neuves : sors de l'habitude.",
+   "prochaine_nouvelle": "6 février à 16h56",
+   "prochaine_pleine": "21 février à 0h23"
+  },
+  "2027-02-06": {
+   "date": "2027-02-06",
+   "phase": "Nouvelle Lune",
+   "illumination": 0,
+   "signe": "Verseau",
+   "ambiance": "idées neuves : sors de l'habitude.",
+   "prochaine_nouvelle": "6 février à 16h56",
+   "prochaine_pleine": "21 février à 0h23"
+  },
+  "2027-02-07": {
+   "date": "2027-02-07",
+   "phase": "Nouvelle Lune",
+   "illumination": 0,
+   "signe": "Verseau",
+   "ambiance": "idées neuves : sors de l'habitude.",
+   "prochaine_nouvelle": "8 mars à 10h29",
+   "prochaine_pleine": "21 février à 0h23"
+  },
+  "2027-02-08": {
+   "date": "2027-02-08",
+   "phase": "Lune croissante",
+   "illumination": 2,
+   "signe": "Poissons",
+   "ambiance": "rêveur et doux : écoute ton intuition.",
+   "prochaine_nouvelle": "8 mars à 10h29",
+   "prochaine_pleine": "21 février à 0h23"
+  },
+  "2027-02-09": {
+   "date": "2027-02-09",
+   "phase": "Lune croissante",
+   "illumination": 6,
+   "signe": "Poissons",
+   "ambiance": "rêveur et doux : écoute ton intuition.",
+   "prochaine_nouvelle": "8 mars à 10h29",
+   "prochaine_pleine": "21 février à 0h23"
+  },
+  "2027-02-10": {
+   "date": "2027-02-10",
+   "phase": "Lune croissante",
+   "illumination": 12,
+   "signe": "Bélier",
+   "ambiance": "envie d'agir vite : lance ce que tu repousses.",
+   "prochaine_nouvelle": "8 mars à 10h29",
+   "prochaine_pleine": "21 février à 0h23"
+  },
+  "2027-02-11": {
+   "date": "2027-02-11",
+   "phase": "Lune croissante",
+   "illumination": 19,
+   "signe": "Bélier",
+   "ambiance": "envie d'agir vite : lance ce que tu repousses.",
+   "prochaine_nouvelle": "8 mars à 10h29",
+   "prochaine_pleine": "21 février à 0h23"
+  },
+  "2027-02-12": {
+   "date": "2027-02-12",
+   "phase": "Lune croissante",
+   "illumination": 28,
+   "signe": "Bélier",
+   "ambiance": "envie d'agir vite : lance ce que tu repousses.",
+   "prochaine_nouvelle": "8 mars à 10h29",
+   "prochaine_pleine": "21 février à 0h23"
+  },
+  "2027-02-13": {
+   "date": "2027-02-13",
+   "phase": "Lune croissante",
+   "illumination": 38,
+   "signe": "Taureau",
+   "ambiance": "besoin de calme et de confort : prends ton temps.",
+   "prochaine_nouvelle": "8 mars à 10h29",
+   "prochaine_pleine": "21 février à 0h23"
+  },
+  "2027-02-14": {
+   "date": "2027-02-14",
+   "phase": "Lune croissante",
+   "illumination": 49,
+   "signe": "Taureau",
+   "ambiance": "besoin de calme et de confort : prends ton temps.",
+   "prochaine_nouvelle": "8 mars à 10h29",
+   "prochaine_pleine": "21 février à 0h23"
+  },
+  "2027-02-15": {
+   "date": "2027-02-15",
+   "phase": "Lune croissante",
+   "illumination": 60,
+   "signe": "Gémeaux",
+   "ambiance": "journée bavarde : appelle, écris, échange.",
+   "prochaine_nouvelle": "8 mars à 10h29",
+   "prochaine_pleine": "21 février à 0h23"
+  },
+  "2027-02-16": {
+   "date": "2027-02-16",
+   "phase": "Lune croissante",
+   "illumination": 71,
+   "signe": "Gémeaux",
+   "ambiance": "journée bavarde : appelle, écris, échange.",
+   "prochaine_nouvelle": "8 mars à 10h29",
+   "prochaine_pleine": "21 février à 0h23"
+  },
+  "2027-02-17": {
+   "date": "2027-02-17",
+   "phase": "Lune croissante",
+   "illumination": 81,
+   "signe": "Cancer",
+   "ambiance": "le cœur est sensible : protège ton cocon.",
+   "prochaine_nouvelle": "8 mars à 10h29",
+   "prochaine_pleine": "21 février à 0h23"
+  },
+  "2027-02-18": {
+   "date": "2027-02-18",
+   "phase": "Lune croissante",
+   "illumination": 90,
+   "signe": "Cancer",
+   "ambiance": "le cœur est sensible : protège ton cocon.",
+   "prochaine_nouvelle": "8 mars à 10h29",
+   "prochaine_pleine": "21 février à 0h23"
+  },
+  "2027-02-19": {
+   "date": "2027-02-19",
+   "phase": "Lune croissante",
+   "illumination": 96,
+   "signe": "Lion",
+   "ambiance": "envie de briller : ose te montrer.",
+   "prochaine_nouvelle": "8 mars à 10h29",
+   "prochaine_pleine": "21 février à 0h23"
+  }
+ }
 }

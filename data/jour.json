@@ -1,21 +1,12 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "phase": "Pleine Lune",
- "illumination": 99,
- "signe": "Gémeaux",
- "ambiance": "journée bavarde : appelle, écris, échange.",
+ "illumination": 100,
+ "signe": "Cancer",
+ "ambiance": "le cœur est sensible : protège ton cocon.",
  "prochaine_nouvelle": "7 janvier à 21h24",
- "prochaine_pleine": "24 décembre à 2h28",
+ "prochaine_pleine": "22 janvier à 13h17",
  "jours": {
-  "2026-12-22": {
-   "date": "2026-12-22",
-   "phase": "Lune croissante",
-   "illumination": 95,
-   "signe": "Gémeaux",
-   "ambiance": "journée bavarde : appelle, écris, échange.",
-   "prochaine_nouvelle": "7 janvier à 21h24",
-   "prochaine_pleine": "24 décembre à 2h28"
-  },
   "2026-12-23": {
    "date": "2026-12-23",
    "phase": "Pleine Lune",
@@ -555,6 +546,15 @@
    "ambiance": "envie de briller : ose te montrer.",
    "prochaine_nouvelle": "8 mars à 10h29",
    "prochaine_pleine": "21 février à 0h23"
+  },
+  "2027-02-21": {
+   "date": "2027-02-21",
+   "phase": "Pleine Lune",
+   "illumination": 100,
+   "signe": "Vierge",
+   "ambiance": "parfait pour ranger et régler les détails.",
+   "prochaine_nouvelle": "8 mars à 10h29",
+   "prochaine_pleine": "22 mars à 11h43"
   }
  }
 }

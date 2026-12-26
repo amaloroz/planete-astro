@@ -1,21 +1,12 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "phase": "Lune décroissante",
- "illumination": 98,
- "signe": "Cancer",
- "ambiance": "le cœur est sensible : protège ton cocon.",
+ "illumination": 93,
+ "signe": "Lion",
+ "ambiance": "envie de briller : ose te montrer.",
  "prochaine_nouvelle": "7 janvier à 21h24",
  "prochaine_pleine": "22 janvier à 13h17",
  "jours": {
-  "2026-12-24": {
-   "date": "2026-12-24",
-   "phase": "Pleine Lune",
-   "illumination": 100,
-   "signe": "Cancer",
-   "ambiance": "le cœur est sensible : protège ton cocon.",
-   "prochaine_nouvelle": "7 janvier à 21h24",
-   "prochaine_pleine": "22 janvier à 13h17"
-  },
   "2026-12-25": {
    "date": "2026-12-25",
    "phase": "Lune décroissante",
@@ -553,6 +544,15 @@
    "illumination": 98,
    "signe": "Vierge",
    "ambiance": "parfait pour ranger et régler les détails.",
+   "prochaine_nouvelle": "8 mars à 10h29",
+   "prochaine_pleine": "22 mars à 11h43"
+  },
+  "2027-02-23": {
+   "date": "2027-02-23",
+   "phase": "Lune décroissante",
+   "illumination": 93,
+   "signe": "Balance",
+   "ambiance": "cherche l'harmonie : apaise les tensions.",
    "prochaine_nouvelle": "8 mars à 10h29",
    "prochaine_pleine": "22 mars à 11h43"
   }

@@ -1,81 +1,81 @@
 {
- "du": "21 décembre",
- "au": "27 décembre 2026",
- "intro": "La semaine de Noël s'ouvre avec le Soleil en Capricorne : on revient à l'essentiel, la famille, les vraies valeurs. La Pleine Lune en Cancer éclaire la nuit du 23 au 24 : les cœurs sont à fleur de peau, les souvenirs remontent. Sois doux avec les autres, et avec toi.",
+ "du": "28 décembre",
+ "au": "3 janvier 2027",
+ "intro": "Dernière semaine de 2026 : on ralentit, on trie, on garde le meilleur. Mercredi demande un peu de patience, puis l'énergie revient dès jeudi pour le réveillon. Le 1er janvier, les idées sont claires : c'est le bon jour pour dire ce que tu veux vraiment en 2027.",
  "dates": [
   [
-   "Lun 21 à 21h50",
-   "Le Soleil entre en Capricorne : c'est le début de l'hiver, on fait le point sur ce qui compte."
+   "Lun 28 → mar 29",
+   "Lune en Vierge : on range, on trie, on finit ce qui traînait avant la nouvelle année."
   ],
   [
-   "Mar 22 → mer 23",
-   "Lune en Gémeaux : on s'appelle, on s'écrit, on règle les derniers préparatifs."
+   "Mer 30 à 0h27",
+   "Le Soleil se frotte à Saturne : la journée peut sembler lourde, avance sans te mettre la pression."
   ],
   [
-   "Jeu 24 à 2h28",
-   "Pleine Lune en Cancer : émotions fortes, besoin de tendresse et de famille."
+   "Mer 30 à 19h59",
+   "Dernier quartier de Lune : le bon soir pour laisser derrière toi ce que 2026 t'a pris."
   ],
   [
-   "Jeu 24 → ven 25",
-   "Lune en Cancer : un Noël de cœur, idéal pour se retrouver ou se réconcilier."
+   "Jeu 31 à 13h02",
+   "Le Soleil et Mars s'entendent bien : l'énergie revient, juste à temps pour le réveillon."
   ],
   [
-   "Ven 25 à 19h22",
-   "Mercure entre en Capricorne : les mots deviennent plus sérieux, on parle de l'avenir."
+   "Ven 1er à 18h07",
+   "Mercure rejoint le Soleil : les idées sont claires, parfait pour écrire tes envies de 2027."
   ],
   [
-   "Sam 26 → dim 27",
-   "Lune en Lion : envie de rire, de sortir et de se faire plaisir."
+   "Dim 3 à 18h55",
+   "Vénus et Jupiter poussent aux excès : attention aux achats coup de cœur et aux belles promesses."
   ]
  ],
  "signes": {
   "Bélier": [
-   "La Pleine Lune éclaire ta famille : un geste simple peut effacer une vieille tension. Après Noël, tu retrouves ton énergie et l'envie de t'amuser.",
-   "samedi 26"
+   "Mercredi, tu as l'impression que tout le monde te freine : choisis une seule bataille et laisse filer le reste. Une parole posée vaut mieux qu'une réponse à chaud, surtout avec ton partenaire ou un proche.",
+   "mercredi 30"
   ],
   "Taureau": [
-   "Un mot tendre ou un appel inattendu te touche beaucoup. En amour, on te montre qu'on tient à toi : laisse-toi gâter, sans compter.",
-   "jeudi 24"
+   "La fin d'année te gâte : jeudi, tout devient plus simple et tes projets reçoivent un vrai coup de pouce. Au réveillon, quelqu'un cherche ta compagnie, alors dis oui sans trop réfléchir.",
+   "jeudi 31"
   ],
   "Gémeaux": [
-   "Mardi et mercredi, tu es partout à la fois. Surveille tes dépenses de dernière minute et garde un vrai moment calme rien que pour toi.",
-   "mercredi 23"
+   "Semaine tranquille, parfaite pour ranger tes papiers et répondre aux messages en retard. Mercredi, une discussion légère peut te donner une belle idée pour janvier.",
+   "mercredi 30"
   ],
   "Cancer": [
-   "La Pleine Lune est dans ton signe : tu ressens tout plus fort. Dis ce que tu as sur le cœur, on t'écoute vraiment.",
-   "jeudi 24"
+   "Après les émotions de Noël, tu retrouves ton calme et tu profites des tiens à ton rythme. Vendredi, un message de bonne année te touche plus que prévu.",
+   "vendredi 1er"
   ],
   "Lion": [
-   "Commence la semaine en douceur, tu as besoin de repos. Dès samedi, la Lune passe chez toi : tu rayonnes et on te réclame.",
-   "samedi 26"
+   "Tu as envie de faire plaisir à tout le monde, mais garde un œil sur tes dépenses, surtout dimanche. Un moment simple à la maison te fera plus de bien qu'une grande sortie.",
+   "dimanche 3"
   ],
   "Vierge": [
-   "Tu veux que tout soit parfait pour tout le monde. Accepte qu'on t'aide : une amitié te fait chaud au cœur autour de Noël.",
-   "vendredi 25"
+   "La Lune est chez toi dès lundi et Mars te donne de l'élan : tu avances vite sur ce qui traînait. On remarque ton efficacité, et quelqu'un te le dit enfin.",
+   "lundi 28"
   ],
   "Balance": [
-   "On remarque enfin tes efforts, au travail ou à la maison. Mercredi, une conversation légère t'aide à trouver le bon mot pour apaiser quelqu'un.",
-   "mercredi 23"
+   "Entre la famille et tes envies à toi, tu te sens tiraillé en milieu de semaine. Mercredi, dis clairement ce que tu veux pour le réveillon : on ne peut pas le deviner.",
+   "mercredi 30"
   ],
   "Scorpion": [
-   "Vénus est toujours chez toi : ton charme opère sans effort. La Pleine Lune t'invite à pardonner, ou à revoir quelqu'un qui te manque.",
-   "vendredi 25"
+   "Vénus est encore chez toi et ton charme ne passe pas inaperçu. Samedi, la Lune te rejoint : ose le message ou l'invitation que tu gardes pour toi.",
+   "samedi 2"
   ],
   "Sagittaire": [
-   "Une confidence te rapproche d'un proche. Mercredi soir, une bonne nouvelle ou une belle idée te redonne le sourire. Le week-end sera joyeux.",
-   "dimanche 27"
+   "Tu lèves le pied avant la nouvelle année, et ça te va bien. Jeudi, une soirée entre amis te rappelle sur qui tu peux vraiment compter.",
+   "jeudi 31"
   ],
   "Capricorne": [
-   "Ta saison commence lundi soir ! La Pleine Lune met ton couple ou une relation proche face à ses émotions : écoute avant de vouloir tout organiser.",
-   "vendredi 25"
+   "C'est ta saison, et l'année commence avec toi : vendredi, tes idées sont claires et tes mots tombent juste. Profites-en pour poser ton premier vrai projet de 2027.",
+   "vendredi 1er"
   ],
   "Verseau": [
-   "Tu cours partout et la fatigue te rend un peu distant. Allège ton programme, et préviens ceux que tu aimes si tu as besoin d'air.",
-   "mardi 22"
+   "Pas de grande agitation cette semaine : tu prends du recul et tu fais le tri dans ton année. Jeudi, une rencontre ou un échange drôle relance ta curiosité.",
+   "jeudi 31"
   ],
   "Poissons": [
-   "La Pleine Lune réveille ton côté romantique et joueur. Un moment avec un enfant, un amour ou un proche te laisse un souvenir précieux.",
-   "jeudi 24"
+   "Tu avances en douceur, entouré de gens qui te font du bien. Samedi, suis ton intuition : une envie de balade ou de retrouvailles tombe pile au bon moment.",
+   "samedi 2"
   ]
  }
 }

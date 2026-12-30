@@ -1,21 +1,12 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "phase": "Lune décroissante",
- "illumination": 66,
- "signe": "Vierge",
- "ambiance": "parfait pour ranger et régler les détails.",
+ "illumination": 56,
+ "signe": "Balance",
+ "ambiance": "cherche l'harmonie : apaise les tensions.",
  "prochaine_nouvelle": "7 janvier à 21h24",
  "prochaine_pleine": "22 janvier à 13h17",
  "jours": {
-  "2026-12-28": {
-   "date": "2026-12-28",
-   "phase": "Lune décroissante",
-   "illumination": 76,
-   "signe": "Vierge",
-   "ambiance": "parfait pour ranger et régler les détails.",
-   "prochaine_nouvelle": "7 janvier à 21h24",
-   "prochaine_pleine": "22 janvier à 13h17"
-  },
   "2026-12-29": {
    "date": "2026-12-29",
    "phase": "Lune décroissante",
@@ -551,6 +542,15 @@
    "date": "2027-02-26",
    "phase": "Lune décroissante",
    "illumination": 69,
+   "signe": "Scorpion",
+   "ambiance": "émotions fortes : dis ce que tu ressens vraiment.",
+   "prochaine_nouvelle": "8 mars à 10h29",
+   "prochaine_pleine": "22 mars à 11h43"
+  },
+  "2027-02-27": {
+   "date": "2027-02-27",
+   "phase": "Lune décroissante",
+   "illumination": 59,
    "signe": "Scorpion",
    "ambiance": "émotions fortes : dis ce que tu ressens vraiment.",
    "prochaine_nouvelle": "8 mars à 10h29",

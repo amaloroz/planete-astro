@@ -1,21 +1,12 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "phase": "Lune décroissante",
- "illumination": 45,
+ "illumination": 35,
  "signe": "Balance",
  "ambiance": "cherche l'harmonie : apaise les tensions.",
  "prochaine_nouvelle": "7 janvier à 21h24",
  "prochaine_pleine": "22 janvier à 13h17",
  "jours": {
-  "2026-12-30": {
-   "date": "2026-12-30",
-   "phase": "Lune décroissante",
-   "illumination": 56,
-   "signe": "Balance",
-   "ambiance": "cherche l'harmonie : apaise les tensions.",
-   "prochaine_nouvelle": "7 janvier à 21h24",
-   "prochaine_pleine": "22 janvier à 13h17"
-  },
   "2026-12-31": {
    "date": "2026-12-31",
    "phase": "Lune décroissante",
@@ -551,6 +542,15 @@
    "date": "2027-02-28",
    "phase": "Lune décroissante",
    "illumination": 50,
+   "signe": "Sagittaire",
+   "ambiance": "besoin d'air et d'horizon : bouge !",
+   "prochaine_nouvelle": "8 mars à 10h29",
+   "prochaine_pleine": "22 mars à 11h43"
+  },
+  "2027-03-01": {
+   "date": "2027-03-01",
+   "phase": "Lune décroissante",
+   "illumination": 40,
    "signe": "Sagittaire",
    "ambiance": "besoin d'air et d'horizon : bouge !",
    "prochaine_nouvelle": "8 mars à 10h29",
